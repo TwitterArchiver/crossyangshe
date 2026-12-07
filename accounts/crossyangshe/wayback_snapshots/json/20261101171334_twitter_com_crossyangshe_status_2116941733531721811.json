@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1561806114274287616",
+    "conversation_id": "2116941733531721811",
+    "created_at": "2026-11-01T17:13:34.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T18:13:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2116941733531721811"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2116941733531721811",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "梦里的朋友需要AZ的帮助，AZ却对昨晚的梦很模糊了，他们正在用搭桥的方法靠近AZ，周围的一切对他们来说都好陌生啊，但是现在已经没有时间了那边因为急需AZ的帮助，他们一直在找AZ，原来已经可以在现实中和梦里沟通了吗好厉害，AZ牛逼牛逼有人AZ过去了，没时间了！说罢，安眠药的药效正好"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1561806114274287616",
+        "conversation_id": "2116941733531721811",
+        "created_at": "2026-11-01T17:13:34.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T18:13:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116941733531721811"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116941733531721811",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "梦里的朋友需要AZ的帮助，AZ却对昨晚的梦很模糊了，他们正在用搭桥的方法靠近AZ，周围的一切对他们来说都好陌生啊，但是现在已经没有时间了那边因为急需AZ的帮助，他们一直在找AZ，原来已经可以在现实中和梦里沟通了吗好厉害，AZ牛逼牛逼有人AZ过去了，没时间了！说罢，安眠药的药效正好"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2116941733531721811",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1778090792390959104/-k1xKj1N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1113,
+          "following_count": 921,
+          "like_count": 8412,
+          "listed_count": 2,
+          "media_count": 319,
+          "tweet_count": 2262
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1561806114274287616",
+    "conversation_id": "2124858275107836258",
+    "created_at": "2026-11-23T13:31:05.000Z",
+    "display_text_range": [
+      0,
+      146
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T14:31:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124858275107836258"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1770098227179892736",
+          "start": 3,
+          "username": "fancyyyy202"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124858275107836258",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 40
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124825947924992321",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @fancyyyy202: 501fo啦谢谢大家！！\n\n&gt; ⤙ &lt; ྀི之前说好的500fo抽奖来啦！\n形式是wx转哦\n\n一等奖：25r*1\n二等奖：13.14r*1\n三等奖：5.2r*2\n\n参与方式：fo➕转帖➕评论\n11月24号20:00开奖哦\n希望大家多多参与！ h…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1718,
+        "media_key": "3_2124825938135490560",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzl7tQaIAApHi4.jpg",
+        "width": 1260
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1561806114274287616",
+        "conversation_id": "2124858275107836258",
+        "created_at": "2026-11-23T13:31:05.000Z",
+        "display_text_range": [
+          0,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T14:31:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124858275107836258"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1770098227179892736",
+              "start": 3,
+              "username": "fancyyyy202"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124858275107836258",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 40
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124825947924992321",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @fancyyyy202: 501fo啦谢谢大家！！\n\n&gt; ⤙ &lt; ྀི之前说好的500fo抽奖来啦！\n形式是wx转哦\n\n一等奖：25r*1\n二等奖：13.14r*1\n三等奖：5.2r*2\n\n参与方式：fo➕转帖➕评论\n11月24号20:00开奖哦\n希望大家多多参与！ h…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124825938135490560"
+          ]
+        },
+        "author_id": "1770098227179892736",
+        "conversation_id": "2124825947924992321",
+        "created_at": "2026-11-23T11:22:37.000Z",
+        "display_text_range": [
+          0,
+          126
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T12:22:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124825947924992321"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eRQs688Ovv",
+              "end": 150,
+              "expanded_url": "https://x.com/fancyyyy202/status/2124825947924992321/photo/1",
+              "media_key": "3_2124825938135490560",
+              "start": 127,
+              "url": "https://t.co/eRQs688Ovv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124825947924992321",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124825938135490560"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 658,
+          "like_count": 45,
+          "quote_count": 1,
+          "reply_count": 39,
+          "retweet_count": 40
+        },
+        "reply_settings": "everyone",
+        "text": "501fo啦谢谢大家！！\n\n&gt; ⤙ &lt; ྀི之前说好的500fo抽奖来啦！\n形式是wx转哦\n\n一等奖：25r*1\n二等奖：13.14r*1\n三等奖：5.2r*2\n\n参与方式：fo➕转帖➕评论\n11月24号20:00开奖哦\n希望大家多多参与！ https://t.co/eRQs688Ovv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2124858275107836258",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123406419802431489/cDKhcezR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1229,
+          "following_count": 1041,
+          "like_count": 9433,
+          "listed_count": 2,
+          "media_count": 380,
+          "tweet_count": 2744
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-19T14:41:28.000Z",
+        "description": "欢迎找我互fo互转哦\n可以管我叫凡西¯꒳¯|09|♀|精神疾病|负能|💊|🔪|🍺|\n飞升线阿斯代伦梦女|强尼银手梦原etj|涅槃乐队全肯定|\n我很温良🥹欢迎随时来找我玩\n🚪68 纯绿日常聊天",
+        "id": "1770098227179892736",
+        "is_identity_verified": false,
+        "location": "博德之门",
+        "most_recent_tweet_id": "2124854584674005153",
+        "name": "fancyyyy🌊",
+        "pinned_tweet_id": "2124431830313308657",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1770098227179892736/1794763323",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1770099862228627456/pJT9Omsa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 511,
+          "following_count": 582,
+          "like_count": 2478,
+          "listed_count": 1,
+          "media_count": 17,
+          "tweet_count": 208
+        },
+        "url": "",
+        "username": "fancyyyy202",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

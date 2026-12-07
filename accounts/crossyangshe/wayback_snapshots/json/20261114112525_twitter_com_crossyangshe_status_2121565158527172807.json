@@ -1,0 +1,110 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1561806114274287616",
+    "conversation_id": "2121565158527172807",
+    "created_at": "2026-11-14T11:25:25.000Z",
+    "display_text_range": [
+      0,
+      125
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T12:25:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2121565158527172807"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2121565158527172807",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "腿开始发软了，这次的PR体验真的很糟糕，刚刚被催要这几个月的房租了，一直没有还，明明才月中啊，还没有到月底啊，明明节衣缩食了，不敢出门状态好差啊，还想着去医院怎么可能啊啊啊啊啊，果咩纳塞啊啊啊啊啊真的对不起这个世界，能对AZ好一点吗？运气能不能好一点"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1561806114274287616",
+        "conversation_id": "2121565158527172807",
+        "created_at": "2026-11-14T11:25:25.000Z",
+        "display_text_range": [
+          0,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T12:25:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121565158527172807"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121565158527172807",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "腿开始发软了，这次的PR体验真的很糟糕，刚刚被催要这几个月的房租了，一直没有还，明明才月中啊，还没有到月底啊，明明节衣缩食了，不敢出门状态好差啊，还想着去医院怎么可能啊啊啊啊啊，果咩纳塞啊啊啊啊啊真的对不起这个世界，能对AZ好一点吗？运气能不能好一点"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2121565158527172807",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1778090792390959104/-k1xKj1N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1164,
+          "following_count": 981,
+          "like_count": 8923,
+          "listed_count": 2,
+          "media_count": 356,
+          "tweet_count": 2510
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

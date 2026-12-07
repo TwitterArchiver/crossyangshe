@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1561806114274287616",
+    "conversation_id": "2127133716929720808",
+    "created_at": "2026-11-30T08:21:35.000Z",
+    "display_text_range": [
+      9,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T09:21:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127317100817727845"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2089102191458213888",
+          "start": 0,
+          "username": "KANRIP0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127317100817727845",
+    "in_reply_to_user_id": "2089102191458213888",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127137666366067197",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@KANRIP0 谢谢你！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1561806114274287616",
+        "conversation_id": "2127133716929720808",
+        "created_at": "2026-11-30T08:21:35.000Z",
+        "display_text_range": [
+          9,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T09:21:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127317100817727845"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2089102191458213888",
+              "start": 0,
+              "username": "KANRIP0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127317100817727845",
+        "in_reply_to_user_id": "2089102191458213888",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127137666366067197",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@KANRIP0 谢谢你！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2089102191458213888",
+        "conversation_id": "2127133716929720808",
+        "created_at": "2026-11-29T20:28:34.000Z",
+        "display_text_range": [
+          14,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T21:28:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127137666366067197"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1561806114274287616",
+              "start": 0,
+              "username": "crossyangshe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127137666366067197",
+        "in_reply_to_user_id": "1561806114274287616",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127133716929720808",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@crossyangshe 摸摸AZ🥺"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Changsha, Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.97087,
+                  28.19874
+                ],
+                "type": "Point"
+              },
+              "locality": "Changsha",
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2127317100817727845",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123406419802431489/cDKhcezR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1239,
+          "following_count": 1058,
+          "like_count": 9867,
+          "listed_count": 2,
+          "media_count": 394,
+          "tweet_count": 2908
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-16T21:33:49.000Z",
+        "description": "无病历-------因为没去医院\n求交友.扩列. / 喜欢二次元和游戏 \n🩸🔪 🗑ed 焦虑 讨厌自己 /几乎无雷点 \n爱魔爪.咖啡. \n可以找我倾诉. \n\n杂食党.啥都看  \n\n你可能雷： 我特别没安全感，和我交友，我可能会很烦，会一直在乎别人的信息。 \n\n颜控身材控别来，我很丑。",
+        "id": "2089102191458213888",
+        "is_identity_verified": false,
+        "location": "马来西亚",
+        "most_recent_tweet_id": "2127280754208227429",
+        "name": "K",
+        "pinned_tweet_id": "2097161229156634963",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2089102191458213888/1787542516",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2089103906190360576/1JQwdpyL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 196,
+          "following_count": 113,
+          "like_count": 10143,
+          "listed_count": 0,
+          "media_count": 52,
+          "tweet_count": 1825
+        },
+        "url": "",
+        "username": "KANRIP0",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

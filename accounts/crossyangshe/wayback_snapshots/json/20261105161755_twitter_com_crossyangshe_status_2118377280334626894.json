@@ -1,0 +1,458 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117199299968987136",
+        "3_2117199299931197440",
+        "3_2117199299918577664",
+        "3_2117199300300271616"
+      ],
+      "media_source_tweet_id": [
+        "2117199312845443077",
+        "2117199312845443077",
+        "2117199312845443077",
+        "2117199312845443077"
+      ]
+    },
+    "author_id": "1561806114274287616",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2118377280334626894",
+    "created_at": "2026-11-05T16:17:55.000Z",
+    "display_text_range": [
+      0,
+      46
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T17:17:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118377280334626894"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1881022435795058688",
+          "start": 3,
+          "username": "xioy31949631"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/dH1mcvInpG",
+          "end": 46,
+          "expanded_url": "https://x.com/xioy31949631/status/2117199312845443077/photo/1",
+          "media_key": "3_2117199299968987136",
+          "start": 23,
+          "url": "https://t.co/dH1mcvInpG"
+        },
+        {
+          "display_url": "pic.x.com/dH1mcvInpG",
+          "end": 46,
+          "expanded_url": "https://x.com/xioy31949631/status/2117199312845443077/photo/1",
+          "media_key": "3_2117199299931197440",
+          "start": 23,
+          "url": "https://t.co/dH1mcvInpG"
+        },
+        {
+          "display_url": "pic.x.com/dH1mcvInpG",
+          "end": 46,
+          "expanded_url": "https://x.com/xioy31949631/status/2117199312845443077/photo/1",
+          "media_key": "3_2117199299918577664",
+          "start": 23,
+          "url": "https://t.co/dH1mcvInpG"
+        },
+        {
+          "display_url": "pic.x.com/dH1mcvInpG",
+          "end": 46,
+          "expanded_url": "https://x.com/xioy31949631/status/2117199312845443077/photo/1",
+          "media_key": "3_2117199300300271616",
+          "start": 23,
+          "url": "https://t.co/dH1mcvInpG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118377280334626894",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2117199299968987136"
+      },
+      {
+        "media_key": "3_2117199299931197440"
+      },
+      {
+        "media_key": "3_2117199299918577664"
+      },
+      {
+        "media_key": "3_2117199300300271616"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117199312845443077",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xioy31949631: 新自介条 https://t.co/dH1mcvInpG"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1720,
+        "media_key": "3_2117199299968987136",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWHNi8FbcAATPUd.jpg",
+        "width": 1320
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2117199299931197440",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWHNi78a0AA_pi2.jpg",
+        "width": 1152
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2117199299918577664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWHNi75aQAAc-i6.jpg",
+        "width": 943
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2117199300300271616",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWHNi9UacAALg_k.jpg",
+        "width": 943
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117199299968987136",
+            "3_2117199299931197440",
+            "3_2117199299918577664",
+            "3_2117199300300271616"
+          ],
+          "media_source_tweet_id": [
+            "2117199312845443077",
+            "2117199312845443077",
+            "2117199312845443077",
+            "2117199312845443077"
+          ]
+        },
+        "author_id": "1561806114274287616",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118377280334626894",
+        "created_at": "2026-11-05T16:17:55.000Z",
+        "display_text_range": [
+          0,
+          46
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T17:17:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118377280334626894"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1881022435795058688",
+              "start": 3,
+              "username": "xioy31949631"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dH1mcvInpG",
+              "end": 46,
+              "expanded_url": "https://x.com/xioy31949631/status/2117199312845443077/photo/1",
+              "media_key": "3_2117199299968987136",
+              "start": 23,
+              "url": "https://t.co/dH1mcvInpG"
+            },
+            {
+              "display_url": "pic.x.com/dH1mcvInpG",
+              "end": 46,
+              "expanded_url": "https://x.com/xioy31949631/status/2117199312845443077/photo/1",
+              "media_key": "3_2117199299931197440",
+              "start": 23,
+              "url": "https://t.co/dH1mcvInpG"
+            },
+            {
+              "display_url": "pic.x.com/dH1mcvInpG",
+              "end": 46,
+              "expanded_url": "https://x.com/xioy31949631/status/2117199312845443077/photo/1",
+              "media_key": "3_2117199299918577664",
+              "start": 23,
+              "url": "https://t.co/dH1mcvInpG"
+            },
+            {
+              "display_url": "pic.x.com/dH1mcvInpG",
+              "end": 46,
+              "expanded_url": "https://x.com/xioy31949631/status/2117199312845443077/photo/1",
+              "media_key": "3_2117199300300271616",
+              "start": 23,
+              "url": "https://t.co/dH1mcvInpG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118377280334626894",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2117199299968987136"
+          },
+          {
+            "media_key": "3_2117199299931197440"
+          },
+          {
+            "media_key": "3_2117199299918577664"
+          },
+          {
+            "media_key": "3_2117199300300271616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117199312845443077",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xioy31949631: 新自介条 https://t.co/dH1mcvInpG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117199299968987136",
+            "3_2117199299931197440",
+            "3_2117199299918577664",
+            "3_2117199300300271616"
+          ]
+        },
+        "author_id": "1881022435795058688",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2117199312845443077",
+        "created_at": "2026-11-02T10:17:06.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T11:17:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117199312845443077"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dH1mcvInpG",
+              "end": 28,
+              "expanded_url": "https://x.com/xioy31949631/status/2117199312845443077/photo/1",
+              "media_key": "3_2117199299968987136",
+              "start": 5,
+              "url": "https://t.co/dH1mcvInpG"
+            },
+            {
+              "display_url": "pic.x.com/dH1mcvInpG",
+              "end": 28,
+              "expanded_url": "https://x.com/xioy31949631/status/2117199312845443077/photo/1",
+              "media_key": "3_2117199299931197440",
+              "start": 5,
+              "url": "https://t.co/dH1mcvInpG"
+            },
+            {
+              "display_url": "pic.x.com/dH1mcvInpG",
+              "end": 28,
+              "expanded_url": "https://x.com/xioy31949631/status/2117199312845443077/photo/1",
+              "media_key": "3_2117199299918577664",
+              "start": 5,
+              "url": "https://t.co/dH1mcvInpG"
+            },
+            {
+              "display_url": "pic.x.com/dH1mcvInpG",
+              "end": 28,
+              "expanded_url": "https://x.com/xioy31949631/status/2117199312845443077/photo/1",
+              "media_key": "3_2117199300300271616",
+              "start": 5,
+              "url": "https://t.co/dH1mcvInpG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117199312845443077",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2117199299968987136"
+          },
+          {
+            "media_key": "3_2117199299931197440"
+          },
+          {
+            "media_key": "3_2117199299918577664"
+          },
+          {
+            "media_key": "3_2117199300300271616"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 9964,
+          "like_count": 49,
+          "quote_count": 0,
+          "reply_count": 8,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "新自介条 https://t.co/dH1mcvInpG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2118377280334626894",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1778090792390959104/-k1xKj1N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1129,
+          "following_count": 941,
+          "like_count": 8547,
+          "listed_count": 2,
+          "media_count": 330,
+          "tweet_count": 2336
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-19T16:54:40.000Z",
+        "description": "12年休学oder\n求互fo都会回的（漏掉请私信）\n不提供任何药商",
+        "id": "1881022435795058688",
+        "is_identity_verified": false,
+        "location": "TG: tindagui1",
+        "most_recent_tweet_id": "2118307106705310112",
+        "name": "戒不掉阿片就去死2.0（互fo大歡迎",
+        "pinned_tweet_id": "2117199312845443077",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1881022435795058688/1792221219",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117832317557481473/CMa-Cn9v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 644,
+          "following_count": 497,
+          "like_count": 176,
+          "listed_count": 0,
+          "media_count": 56,
+          "tweet_count": 411
+        },
+        "url": "",
+        "username": "xioy31949631",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1561806114274287616",
+    "conversation_id": "2127730117749485693",
+    "created_at": "2026-12-01T14:47:23.000Z",
+    "display_text_range": [
+      14,
+      43
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T15:47:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127776579585786147"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2013777336802656256",
+          "start": 0,
+          "username": "motozuke2007"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127776579585786147",
+    "in_reply_to_user_id": "2013777336802656256",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127730117749485693",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@motozuke2007 头发可以染一下会更好看啊，挂耳挑染鲜艳一点的颜色会很好看！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2127730106856775680",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYc3Qk0aIAAInIS.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127730106802286592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYc3QknasAAB_Lp.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127730106806489088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYc3Qkoa0AAvIiK.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1561806114274287616",
+        "conversation_id": "2127730117749485693",
+        "created_at": "2026-12-01T14:47:23.000Z",
+        "display_text_range": [
+          14,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T15:47:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127776579585786147"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2013777336802656256",
+              "start": 0,
+              "username": "motozuke2007"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127776579585786147",
+        "in_reply_to_user_id": "2013777336802656256",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127730117749485693",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@motozuke2007 头发可以染一下会更好看啊，挂耳挑染鲜艳一点的颜色会很好看！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127730106856775680",
+            "3_2127730106802286592",
+            "3_2127730106806489088"
+          ]
+        },
+        "author_id": "2013777336802656256",
+        "conversation_id": "2127730117749485693",
+        "created_at": "2026-12-01T11:42:46.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T12:42:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127730117749485693"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/z48iLJW4Kz",
+              "end": 30,
+              "expanded_url": "https://x.com/motozuke2007/status/2127730117749485693/photo/1",
+              "media_key": "3_2127730106856775680",
+              "start": 7,
+              "url": "https://t.co/z48iLJW4Kz"
+            },
+            {
+              "display_url": "pic.x.com/z48iLJW4Kz",
+              "end": 30,
+              "expanded_url": "https://x.com/motozuke2007/status/2127730117749485693/photo/2",
+              "media_key": "3_2127730106802286592",
+              "start": 7,
+              "url": "https://t.co/z48iLJW4Kz"
+            },
+            {
+              "display_url": "pic.x.com/z48iLJW4Kz",
+              "end": 30,
+              "expanded_url": "https://x.com/motozuke2007/status/2127730117749485693/photo/3",
+              "media_key": "3_2127730106806489088",
+              "start": 7,
+              "url": "https://t.co/z48iLJW4Kz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127730117749485693",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127730106856775680"
+          },
+          {
+            "media_key": "3_2127730106802286592"
+          },
+          {
+            "media_key": "3_2127730106806489088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1272,
+          "like_count": 34,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "坐等头发留长 https://t.co/z48iLJW4Kz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Changsha, Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.97087,
+                  28.19874
+                ],
+                "type": "Point"
+              },
+              "locality": "Changsha",
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2127776579585786147",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123406419802431489/cDKhcezR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1257,
+          "following_count": 1089,
+          "like_count": 10084,
+          "listed_count": 2,
+          "media_count": 403,
+          "tweet_count": 2988
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-21T00:55:15.000Z",
+        "description": "栗芙的小糖铺🍬开张啦！！！\n雌：韩补，德贴，5倍自制凝胶，庚酸雌二醇\n抗雄：100色\ntg 号https://t.co/xpHkeZMnB4\n微信：motozuke2007\nqq：2538657742\n老婆@Patrick_Cream\n姐姐@g1_stay",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 103,
+                "username": "Patrick_Cream"
+              },
+              {
+                "end": 128,
+                "start": 120,
+                "username": "g1_stay"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/motozuke2007",
+                "end": 70,
+                "expanded_url": "https://t.me/motozuke2007",
+                "start": 47,
+                "url": "https://t.co/xpHkeZMnB4"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/motozuke2007",
+                "end": 23,
+                "expanded_url": "https://t.me/motozuke2007",
+                "start": 0,
+                "url": "https://t.co/xpHkeZMnB4"
+              }
+            ]
+          }
+        },
+        "id": "2013777336802656256",
+        "is_identity_verified": false,
+        "location": "山西运城",
+        "most_recent_tweet_id": "2127774178233491725",
+        "name": "栗芙🍥｜糖商🍬",
+        "pinned_tweet_id": "2126524048360497520",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2013777336802656256/1794938619",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121154470704783360/-LOePsHS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1611,
+          "following_count": 1255,
+          "like_count": 1038,
+          "listed_count": 1,
+          "media_count": 141,
+          "tweet_count": 893
+        },
+        "url": "https://t.co/xpHkeZMnB4",
+        "username": "motozuke2007",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1561806114274287616",
+    "conversation_id": "2127301393803587620",
+    "created_at": "2026-12-01T03:30:52.000Z",
+    "display_text_range": [
+      10,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T04:30:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127606328298447075"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1935828166960177152",
+          "start": 0,
+          "username": "zouz0201"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127606328298447075",
+    "in_reply_to_user_id": "1935828166960177152",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127301393803587620",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@zouz0201 心死了，人也半死不活了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1561806114274287616",
+        "conversation_id": "2127301393803587620",
+        "created_at": "2026-12-01T03:30:52.000Z",
+        "display_text_range": [
+          10,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T04:30:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127606328298447075"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1935828166960177152",
+              "start": 0,
+              "username": "zouz0201"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127606328298447075",
+        "in_reply_to_user_id": "1935828166960177152",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127301393803587620",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@zouz0201 心死了，人也半死不活了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1935828166960177152",
+        "conversation_id": "2127301393803587620",
+        "created_at": "2026-11-30T07:19:10.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T08:19:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127301393803587620"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127301393803587620",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 3384,
+          "like_count": 105,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "以前很喜欢自残，也喜欢割的很深，喜欢割的很深的人，喜欢追求更深的伤痕，现在已经半年没割了，没有力气也没有心情去割"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Changsha, Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.97087,
+                  28.19874
+                ],
+                "type": "Point"
+              },
+              "locality": "Changsha",
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2127606328298447075",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123406419802431489/cDKhcezR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1246,
+          "following_count": 1077,
+          "like_count": 9991,
+          "listed_count": 2,
+          "media_count": 397,
+          "tweet_count": 2953
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-19T22:33:12.000Z",
+        "description": "网络已死 我却新生",
+        "id": "1935828166960177152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2127568052976079227",
+        "name": "失败作",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1935828166960177152/1751162419",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127272579543236608/GhW7Pahv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1281,
+          "following_count": 112,
+          "like_count": 1437,
+          "listed_count": 2,
+          "media_count": 93,
+          "tweet_count": 1667
+        },
+        "url": "",
+        "username": "zouz0201",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

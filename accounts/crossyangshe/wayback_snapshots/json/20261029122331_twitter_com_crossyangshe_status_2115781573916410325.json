@@ -1,0 +1,327 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1561806114274287616",
+    "conversation_id": "2115781573916410325",
+    "created_at": "2026-10-29T12:23:31.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T13:23:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115781573916410325"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2053892249851998208",
+          "start": 3,
+          "username": "iiq1427276"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115781573916410325",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115714016731619649",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @iiq1427276: 💙自介💙\n08|中抑|解离🚬🍺🔪\n可以叫我夏美or小霜都可以\n我推|水上由岐 超天酱 曾根美雪 祢豆子 玛蒂尔达 昆虫学者\n墙内是小画师  接稿中\n想交朋友欢迎和我互动orz我性格很好的\n把推当朋友圈都是一些牢骚以及我的画\np1是我自设 p2现生…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2115713989753860096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVyGqgWacAAb8Xt.jpg",
+        "width": 1440
+      },
+      {
+        "height": 2000,
+        "media_key": "3_2115713999254040576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVyGrDvbsAAkeqj.jpg",
+        "width": 1500
+      },
+      {
+        "height": 1037,
+        "media_key": "3_2115714009945210880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVyGrrkaAAAyKeZ.jpg",
+        "width": 1037
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1561806114274287616",
+        "conversation_id": "2115781573916410325",
+        "created_at": "2026-10-29T12:23:31.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T13:23:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115781573916410325"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2053892249851998208",
+              "start": 3,
+              "username": "iiq1427276"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115781573916410325",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115714016731619649",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @iiq1427276: 💙自介💙\n08|中抑|解离🚬🍺🔪\n可以叫我夏美or小霜都可以\n我推|水上由岐 超天酱 曾根美雪 祢豆子 玛蒂尔达 昆虫学者\n墙内是小画师  接稿中\n想交朋友欢迎和我互动orz我性格很好的\n把推当朋友圈都是一些牢骚以及我的画\np1是我自设 p2现生…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115713989753860096",
+            "3_2115713999254040576",
+            "3_2115714009945210880"
+          ]
+        },
+        "author_id": "2053892249851998208",
+        "conversation_id": "2115714016731619649",
+        "created_at": "2026-10-29T07:55:04.000Z",
+        "display_text_range": [
+          0,
+          161
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T08:55:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115714016731619649"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "NGL: Anonymous Q&A",
+              "display_url": "ngl.link/nana42012",
+              "end": 161,
+              "expanded_url": "https://ngl.link/nana42012",
+              "images": [
+                {
+                  "height": 785,
+                  "url": "https://pbs.twimg.com/news_img/2115708075277717505/wkB_-j5B?format=jpg&name=orig",
+                  "width": 1500
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2115708075277717505/wkB_-j5B?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 138,
+              "status": 200,
+              "title": "@NANA: Send me anonymous messages!",
+              "unwound_url": "https://ngl.link/nana42012",
+              "url": "https://t.co/2lFCBvhGJp"
+            },
+            {
+              "display_url": "pic.x.com/G7FGrctLWA",
+              "end": 185,
+              "expanded_url": "https://x.com/iiq1427276/status/2115714016731619649/photo/1",
+              "media_key": "3_2115713989753860096",
+              "start": 162,
+              "url": "https://t.co/G7FGrctLWA"
+            },
+            {
+              "display_url": "pic.x.com/G7FGrctLWA",
+              "end": 185,
+              "expanded_url": "https://x.com/iiq1427276/status/2115714016731619649/photo/1",
+              "media_key": "3_2115713999254040576",
+              "start": 162,
+              "url": "https://t.co/G7FGrctLWA"
+            },
+            {
+              "display_url": "pic.x.com/G7FGrctLWA",
+              "end": 185,
+              "expanded_url": "https://x.com/iiq1427276/status/2115714016731619649/photo/1",
+              "media_key": "3_2115714009945210880",
+              "start": 162,
+              "url": "https://t.co/G7FGrctLWA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115714016731619649",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2115713989753860096"
+          },
+          {
+            "media_key": "3_2115713999254040576"
+          },
+          {
+            "media_key": "3_2115714009945210880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 324,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "💙自介💙\n08|中抑|解离🚬🍺🔪\n可以叫我夏美or小霜都可以\n我推|水上由岐 超天酱 曾根美雪 祢豆子 玛蒂尔达 昆虫学者\n墙内是小画师  接稿中\n想交朋友欢迎和我互动orz我性格很好的\n把推当朋友圈都是一些牢骚以及我的画\np1是我自设 p2现生 p3罒ω罒感谢打赏\n欢迎提问https://t.co/2lFCBvhGJp https://t.co/G7FGrctLWA"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Changsha, Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.97087,
+                  28.19874
+                ],
+                "type": "Point"
+              },
+              "locality": "Changsha",
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2115781573916410325",
+        "name": "AZ.",
+        "pinned_tweet_id": "2085780050759328158",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1778090792390959104/-k1xKj1N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1021,
+          "following_count": 893,
+          "like_count": 8295,
+          "listed_count": 2,
+          "media_count": 301,
+          "tweet_count": 2174
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-11T17:38:33.000Z",
+        "description": "叫我夏美就好\n08|水上由岐超天酱重度依赖|友跨友一切|会画一些画可以找我约稿💟互fo欢迎\n一个精神病的碎碎念而已。。。\nNGL:https://t.co/diAl8e8BKR",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/nana42012",
+                "end": 88,
+                "expanded_url": "https://ngl.link/nana42012",
+                "start": 65,
+                "url": "https://t.co/diAl8e8BKR"
+              }
+            ]
+          }
+        },
+        "id": "2053892249851998208",
+        "is_identity_verified": false,
+        "location": "时间是带走我的洪水，但我亦为河流",
+        "most_recent_tweet_id": "2115714016731619649",
+        "name": "众生蒙太奇",
+        "pinned_tweet_id": "2115714016731619649",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2053892249851998208/1783680231",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115515876590100480/MBcCpBlt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 760,
+          "following_count": 211,
+          "like_count": 2140,
+          "listed_count": 0,
+          "media_count": 102,
+          "tweet_count": 983
+        },
+        "url": "",
+        "username": "iiq1427276",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

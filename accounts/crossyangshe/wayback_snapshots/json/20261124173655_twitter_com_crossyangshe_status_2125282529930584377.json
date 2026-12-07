@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1561806114274287616",
+    "conversation_id": "2125229586174943656",
+    "created_at": "2026-11-24T17:36:55.000Z",
+    "display_text_range": [
+      10,
+      13
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T18:36:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125282529930584377"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2124460860550918144",
+          "start": 0,
+          "username": "Aech9528"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125282529930584377",
+    "in_reply_to_user_id": "2124460860550918144",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125229586174943656",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Aech9528 求中奖"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1561806114274287616",
+        "conversation_id": "2125229586174943656",
+        "created_at": "2026-11-24T17:36:55.000Z",
+        "display_text_range": [
+          10,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T18:36:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125282529930584377"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2124460860550918144",
+              "start": 0,
+              "username": "Aech9528"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125282529930584377",
+        "in_reply_to_user_id": "2124460860550918144",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125229586174943656",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Aech9528 求中奖"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2124460860550918144",
+        "conversation_id": "2125229586174943656",
+        "created_at": "2026-11-24T14:06:32.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T15:06:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125229586174943656"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125229586174943656",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 311,
+          "like_count": 29,
+          "quote_count": 0,
+          "reply_count": 31,
+          "retweet_count": 11
+        },
+        "reply_settings": "everyone",
+        "text": "快破两百fo了\n第二期还没开\n🌟先抽一个20r🌟\n⚠️参与条件与抽奖方式：\n评论里面抽 新人需要先关注 会回关\n明天25号晚上22:00开奖✨✨"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Changsha, Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.97087,
+                  28.19874
+                ],
+                "type": "Point"
+              },
+              "locality": "Changsha",
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2125282529930584377",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123406419802431489/cDKhcezR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1233,
+          "following_count": 1046,
+          "like_count": 9485,
+          "listed_count": 2,
+          "media_count": 380,
+          "tweet_count": 2764
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-22T11:13:07.000Z",
+        "description": "大号@Aech9527 也是小路｜双性恋小0｜02年医大学生｜考了证是执证医师｜中抑｜利他属性互关互fo必回｜会去互关串门｜下面是我纸飞机联系方式可以加｜万一封号有地方联系 ｜（抽奖可以折现的宝宝们）（原账号冻结在申诉）不涉政不违法🇨🇳",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 11,
+                "start": 2,
+                "username": "Aech9527"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+1js8MtFVCpBkM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+1js8MtFVCpBkMDg1",
+                "start": 0,
+                "url": "https://t.co/BNXq5Qvn57"
+              }
+            ]
+          }
+        },
+        "id": "2124460860550918144",
+        "is_identity_verified": false,
+        "location": "美国",
+        "most_recent_tweet_id": "2125270604119155055",
+        "name": "Aech小路2.0",
+        "pinned_tweet_id": "2124491635874845172",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2124460860550918144/1795346214",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124462064857182208/fpvIz0Kp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 206,
+          "following_count": 210,
+          "like_count": 322,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 175
+        },
+        "url": "https://t.co/BNXq5Qvn57",
+        "username": "Aech9528",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

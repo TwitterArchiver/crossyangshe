@@ -1,0 +1,253 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1561806114274287616",
+    "conversation_id": "2121484681128653112",
+    "created_at": "2026-11-14T06:51:22.000Z",
+    "display_text_range": [
+      15,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T07:51:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121496190785347926"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2113023691852591104",
+          "start": 0,
+          "username": "MIMIsama_8964"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121496190785347926",
+    "in_reply_to_user_id": "2113023691852591104",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121484681128653112",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@MIMIsama_8964 卖血还能赚钱的吗？上学期间献过几次血，都是无偿的，现在的血估计都没有人要了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1452,
+        "media_key": "3_2121484648035561472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXEHDBqasAAl77u.jpg",
+        "width": 1125
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1561806114274287616",
+        "conversation_id": "2121484681128653112",
+        "created_at": "2026-11-14T06:51:22.000Z",
+        "display_text_range": [
+          15,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T07:51:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121496190785347926"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2113023691852591104",
+              "start": 0,
+              "username": "MIMIsama_8964"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121496190785347926",
+        "in_reply_to_user_id": "2113023691852591104",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121484681128653112",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@MIMIsama_8964 卖血还能赚钱的吗？上学期间献过几次血，都是无偿的，现在的血估计都没有人要了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121484648035561472"
+          ]
+        },
+        "author_id": "2113023691852591104",
+        "conversation_id": "2121484681128653112",
+        "created_at": "2026-11-14T06:05:37.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T07:05:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121484681128653112"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/K9icmAknxI",
+              "end": 72,
+              "expanded_url": "https://x.com/MIMIsama_8964/status/2121484681128653112/photo/1",
+              "media_key": "3_2121484648035561472",
+              "start": 49,
+              "url": "https://t.co/K9icmAknxI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121484681128653112",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121484648035561472"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 48,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今天去卖血赚了500块，等老子租个号上航天打死你们，一个二个的都别跑，都给我等着，打完明天接着献 https://t.co/K9icmAknxI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Changsha, Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.97087,
+                  28.19874
+                ],
+                "type": "Point"
+              },
+              "locality": "Changsha",
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2121496190785347926",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1778090792390959104/-k1xKj1N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1157,
+          "following_count": 976,
+          "like_count": 8876,
+          "listed_count": 2,
+          "media_count": 353,
+          "tweet_count": 2490
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-21T21:45:42.000Z",
+        "description": "都是随便瞎几把发的，lgbtia+全友好\n雷傻逼和粉红/isfp    纯黄推请别fo我\nMIMI UP 碎碎念/测评神必物质\n已地狱归来，目前有钱测评很多物质\n有什么想看的物质可以私信我\n哦对了",
+        "id": "2113023691852591104",
+        "is_identity_verified": false,
+        "location": "宛平南路600号",
+        "most_recent_tweet_id": "2121492282193117580",
+        "name": "米哥，梦想哭了。",
+        "pinned_tweet_id": "2118991614492422226",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2113023691852591104/1793800984",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113032953794334720/xCobtvqR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 332,
+          "following_count": 82,
+          "like_count": 470,
+          "listed_count": 0,
+          "media_count": 35,
+          "tweet_count": 391
+        },
+        "url": "",
+        "username": "MIMIsama_8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

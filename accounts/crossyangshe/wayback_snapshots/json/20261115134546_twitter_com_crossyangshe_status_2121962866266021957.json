@@ -1,0 +1,331 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121962857785184256"
+      ]
+    },
+    "author_id": "1561806114274287616",
+    "conversation_id": "2121958900312530974",
+    "created_at": "2026-11-15T13:45:46.000Z",
+    "display_text_range": [
+      0,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T14:45:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121962866266021957"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/zBTCfMFztK",
+          "end": 41,
+          "expanded_url": "https://x.com/crossyangshe/status/2121962866266021957/photo/1",
+          "media_key": "3_2121962857785184256",
+          "start": 18,
+          "url": "https://t.co/zBTCfMFztK"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121962866266021957",
+    "in_reply_to_user_id": "1561806114274287616",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121962857785184256"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121958900312530974",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "现在还有这个活动，这个价格太离谱了 https://t.co/zBTCfMFztK"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1649,
+        "media_key": "3_2121962857785184256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXK5-fzb0AAmQgY.jpg",
+        "width": 1236
+      },
+      {
+        "height": 2550,
+        "media_key": "3_2121958870117740544",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXK2WYlbcAAuDHQ.jpg",
+        "width": 1843
+      },
+      {
+        "height": 1205,
+        "media_key": "3_2121958878296645632",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXK2W3DboAAydip.jpg",
+        "width": 1260
+      },
+      {
+        "height": 2800,
+        "media_key": "3_2121958883745026049",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXK2XLWbUAEFegy.jpg",
+        "width": 1260
+      },
+      {
+        "height": 2800,
+        "media_key": "3_2121958890535546880",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXK2XkpacAATJwr.jpg",
+        "width": 1260
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121962857785184256"
+          ]
+        },
+        "author_id": "1561806114274287616",
+        "conversation_id": "2121958900312530974",
+        "created_at": "2026-11-15T13:45:46.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T14:45:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121962866266021957"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/zBTCfMFztK",
+              "end": 41,
+              "expanded_url": "https://x.com/crossyangshe/status/2121962866266021957/photo/1",
+              "media_key": "3_2121962857785184256",
+              "start": 18,
+              "url": "https://t.co/zBTCfMFztK"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121962866266021957",
+        "in_reply_to_user_id": "1561806114274287616",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121962857785184256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121958900312530974",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "现在还有这个活动，这个价格太离谱了 https://t.co/zBTCfMFztK"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121958870117740544",
+            "3_2121958878296645632",
+            "3_2121958883745026049",
+            "3_2121958890535546880"
+          ]
+        },
+        "author_id": "1561806114274287616",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121958900312530974",
+        "created_at": "2026-11-15T13:30:00.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T14:30:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121958900312530974"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PErF4tjRPl",
+              "end": 62,
+              "expanded_url": "https://x.com/crossyangshe/status/2121958900312530974/photo/1",
+              "media_key": "3_2121958870117740544",
+              "start": 39,
+              "url": "https://t.co/PErF4tjRPl"
+            },
+            {
+              "display_url": "pic.x.com/PErF4tjRPl",
+              "end": 62,
+              "expanded_url": "https://x.com/crossyangshe/status/2121958900312530974/photo/2",
+              "media_key": "3_2121958878296645632",
+              "start": 39,
+              "url": "https://t.co/PErF4tjRPl"
+            },
+            {
+              "display_url": "pic.x.com/PErF4tjRPl",
+              "end": 62,
+              "expanded_url": "https://x.com/crossyangshe/status/2121958900312530974/photo/3",
+              "media_key": "3_2121958883745026049",
+              "start": 39,
+              "url": "https://t.co/PErF4tjRPl"
+            },
+            {
+              "display_url": "pic.x.com/PErF4tjRPl",
+              "end": 62,
+              "expanded_url": "https://x.com/crossyangshe/status/2121958900312530974/photo/4",
+              "media_key": "3_2121958890535546880",
+              "start": 39,
+              "url": "https://t.co/PErF4tjRPl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121958900312530974",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121958870117740544"
+          },
+          {
+            "media_key": "3_2121958878296645632"
+          },
+          {
+            "media_key": "3_2121958883745026049"
+          },
+          {
+            "media_key": "3_2121958890535546880"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 43,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "大家快去抽这个卷，会员购现在好有些商品好便宜，好多人都在买，去晚了就买不到了 https://t.co/PErF4tjRPl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Changsha, Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.97087,
+                  28.19874
+                ],
+                "type": "Point"
+              },
+              "locality": "Changsha",
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2121962866266021957",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1778090792390959104/-k1xKj1N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1172,
+          "following_count": 983,
+          "like_count": 9004,
+          "listed_count": 2,
+          "media_count": 362,
+          "tweet_count": 2547
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

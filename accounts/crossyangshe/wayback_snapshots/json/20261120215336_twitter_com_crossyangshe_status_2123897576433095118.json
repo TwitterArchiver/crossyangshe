@@ -1,0 +1,251 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1561806114274287616",
+    "conversation_id": "2123890973466083507",
+    "created_at": "2026-11-20T21:53:36.000Z",
+    "display_text_range": [
+      16,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T22:53:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123897576433095118"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1401219416310775808",
+          "start": 0,
+          "username": "QingGuo_kusuri"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123897576433095118",
+    "in_reply_to_user_id": "1401219416310775808",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123896949468479749",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@QingGuo_kusuri 几个在一起吧不清楚方面人品和生活习惯会很难受的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1561806114274287616",
+        "conversation_id": "2123890973466083507",
+        "created_at": "2026-11-20T21:53:36.000Z",
+        "display_text_range": [
+          16,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T22:53:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123897576433095118"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1401219416310775808",
+              "start": 0,
+              "username": "QingGuo_kusuri"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123897576433095118",
+        "in_reply_to_user_id": "1401219416310775808",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123896949468479749",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@QingGuo_kusuri 几个在一起吧不清楚方面人品和生活习惯会很难受的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1401219416310775808",
+        "conversation_id": "2123890973466083507",
+        "created_at": "2026-11-20T21:51:07.000Z",
+        "display_text_range": [
+          14,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T22:51:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123896949468479749"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1561806114274287616",
+              "start": 0,
+              "username": "crossyangshe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123896949468479749",
+        "in_reply_to_user_id": "1561806114274287616",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123890973466083507",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@crossyangshe 条件理想的话找几个认识的聚一起挂壁应该也还行"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Changsha, Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.97087,
+                  28.19874
+                ],
+                "type": "Point"
+              },
+              "locality": "Changsha",
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2123897576433095118",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123406419802431489/cDKhcezR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1206,
+          "following_count": 1016,
+          "like_count": 9266,
+          "listed_count": 2,
+          "media_count": 373,
+          "tweet_count": 2659
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-06-05T16:48:52.000Z",
+        "description": "07男生‖一般打工仔‖只发各种日常不建政当qq空间玩‖互fo欢迎‖中国人‖动漫宅\n注:不良嗜好和一切让您感受不满之处请谅解\n\n喜好🚬:万宝路 软包原味/dry柑橘/樱花/薄荷巧克力/冰爆系列 ‖ 柔和七星 7-10mg /蓝莓/冰薄荷\n五叶神‖中南海典8/蓝莓中支/绿茶薄荷\n\n喜好🍷:威士忌‖朗姆‖本地或者日本啤酒",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ribenyan.com",
+                "end": 23,
+                "expanded_url": "http://ribenyan.com",
+                "start": 0,
+                "url": "https://t.co/FpOtr839p4"
+              }
+            ]
+          }
+        },
+        "id": "1401219416310775808",
+        "is_identity_verified": false,
+        "location": "内心世界",
+        "most_recent_tweet_id": "2123896949468479749",
+        "name": "青果_kusuri",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1401219416310775808/1793435289",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100323112420265984/p6qPIuTJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 89,
+          "following_count": 1713,
+          "like_count": 493,
+          "listed_count": 0,
+          "media_count": 79,
+          "tweet_count": 400
+        },
+        "url": "https://t.co/FpOtr839p4",
+        "username": "QingGuo_kusuri",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

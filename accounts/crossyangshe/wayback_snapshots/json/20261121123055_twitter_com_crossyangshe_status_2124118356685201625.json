@@ -1,0 +1,253 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1561806114274287616",
+    "conversation_id": "2123971869611299269",
+    "created_at": "2026-11-21T12:30:55.000Z",
+    "display_text_range": [
+      14,
+      159
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T13:30:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124118356685201625"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1270579425592180739",
+          "start": 0,
+          "username": "Realxiaoxing"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124118356685201625",
+    "in_reply_to_user_id": "1270579425592180739",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124096401462440304",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Realxiaoxing 没有手里的钱不够租房子，没错，远不够，如果最少考虑有押1付1的配置来的的话500-800块钱的机乎都得线上搞套路的，很少看见有实打实招这一价位了的，再往上就没钱了哎，平时日常吃喝药钱都是一个头疼的难题可能还有考虑找工作这个一直困扰更久的问题AZ不知道这精神状态是否还能上班不过编进去应该可以"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1561806114274287616",
+        "conversation_id": "2123971869611299269",
+        "created_at": "2026-11-21T12:30:55.000Z",
+        "display_text_range": [
+          14,
+          159
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T13:30:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124118356685201625"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1270579425592180739",
+              "start": 0,
+              "username": "Realxiaoxing"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124118356685201625",
+        "in_reply_to_user_id": "1270579425592180739",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124096401462440304",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Realxiaoxing 没有手里的钱不够租房子，没错，远不够，如果最少考虑有押1付1的配置来的的话500-800块钱的机乎都得线上搞套路的，很少看见有实打实招这一价位了的，再往上就没钱了哎，平时日常吃喝药钱都是一个头疼的难题可能还有考虑找工作这个一直困扰更久的问题AZ不知道这精神状态是否还能上班不过编进去应该可以"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1270579425592180739",
+        "conversation_id": "2123971869611299269",
+        "created_at": "2026-11-21T11:03:40.000Z",
+        "display_text_range": [
+          14,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T12:03:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124096401462440304"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1561806114274287616",
+              "start": 0,
+              "username": "crossyangshe"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124096401462440304",
+        "in_reply_to_user_id": "1561806114274287616",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 6,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123971869611299269",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@crossyangshe 多少钱租的房子啊👀\n哔哔哔"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2124118356685201625",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123406419802431489/cDKhcezR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1208,
+          "following_count": 1019,
+          "like_count": 9298,
+          "listed_count": 2,
+          "media_count": 375,
+          "tweet_count": 2671
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-06-10T05:00:25.000Z",
+        "description": "人设:网络bot，性别无（友人类）\n会点法术，是个会魔法的中国律师\nSwitch，双子座，单身\n互fo请私信，哔哔哔\n摸鱼，性取向女♀\n最爱随机刷帖交朋友，哔哔哔\nngl匿名链接:https://t.co/2sAm5nOpRh\n电报链接：https://t.co/Kr5xo01Zdj",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/realxiaoxing",
+                "end": 113,
+                "expanded_url": "https://ngl.link/realxiaoxing",
+                "start": 90,
+                "url": "https://t.co/2sAm5nOpRh"
+              },
+              {
+                "display_url": "t.me/bbjixiaoxing",
+                "end": 142,
+                "expanded_url": "http://t.me/bbjixiaoxing",
+                "start": 119,
+                "url": "https://t.co/Kr5xo01Zdj"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.bibiji.cyou",
+                "end": 23,
+                "expanded_url": "https://blog.bibiji.cyou/",
+                "start": 0,
+                "url": "https://t.co/R7SjnIzVCG"
+              }
+            ]
+          }
+        },
+        "id": "1270579425592180739",
+        "is_identity_verified": false,
+        "location": "Intelnet",
+        "most_recent_tweet_id": "2124096595352551705",
+        "name": "哔哔姬",
+        "pinned_tweet_id": "2120176727397916703",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1270579425592180739/1633400142",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106242036194267136/IAxBaENi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5038,
+          "following_count": 870,
+          "like_count": 58959,
+          "listed_count": 19,
+          "media_count": 1473,
+          "tweet_count": 15168
+        },
+        "url": "https://t.co/R7SjnIzVCG",
+        "username": "Realxiaoxing",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

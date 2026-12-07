@@ -1,0 +1,409 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1561806114274287616",
+    "conversation_id": "2127716612916858963",
+    "created_at": "2026-12-01T12:05:47.000Z",
+    "display_text_range": [
+      10,
+      84
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T13:05:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127735913040228396"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1779774601100189696",
+          "start": 0,
+          "username": "doll7799"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127735913040228396",
+    "in_reply_to_user_id": "1779774601100189696",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127716612916858963",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@doll7799 AZ也是啊AZ特别感同身受😭😭😭AZ能理解你的心情AZ和家里人也断了关心为了维持生活买药去医院卖掉了很多很多东西然后自己还一无是处什么都做不了QAQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1418,
+        "media_key": "3_2127716594138882049",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYcq-CBaIAE1zAd.jpg",
+        "width": 1440
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127716351104208897",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYcqv4pbUAEu05r.jpg",
+        "width": 1154
+      },
+      {
+        "height": 2020,
+        "media_key": "3_2127716351318032384",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYcqv5caAAAAPOq.jpg",
+        "width": 1279
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127716351125131264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYcqv4uakAAxGpX.jpg",
+        "width": 946
+      },
+      {
+        "height": 1977,
+        "media_key": "3_2127716351083237377",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYcqv4kbUAEFW70.jpg",
+        "width": 1155
+      },
+      {
+        "height": 1777,
+        "media_key": "3_2127716351150280704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYcqv40aUAA6o3Y.jpg",
+        "width": 1139
+      },
+      {
+        "height": 856,
+        "media_key": "3_2127716351368372224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYcqv5oaIAAZzxR.jpg",
+        "width": 1120
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1561806114274287616",
+        "conversation_id": "2127716612916858963",
+        "created_at": "2026-12-01T12:05:47.000Z",
+        "display_text_range": [
+          10,
+          84
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T13:05:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127735913040228396"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1779774601100189696",
+              "start": 0,
+              "username": "doll7799"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127735913040228396",
+        "in_reply_to_user_id": "1779774601100189696",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127716612916858963",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@doll7799 AZ也是啊AZ特别感同身受😭😭😭AZ能理解你的心情AZ和家里人也断了关心为了维持生活买药去医院卖掉了很多很多东西然后自己还一无是处什么都做不了QAQ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127716594138882049",
+            "3_2127716351104208897",
+            "3_2127716351318032384",
+            "3_2127716351125131264",
+            "3_2127716351083237377",
+            "3_2127716351150280704",
+            "3_2127716351368372224"
+          ]
+        },
+        "author_id": "1779774601100189696",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127716612916858963",
+        "created_at": "2026-12-01T10:49:06.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T11:48:11.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127716383110963634",
+          "2127716612916858963"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yanb5735co",
+              "end": 164,
+              "expanded_url": "https://x.com/doll7799/status/2127716612916858963/photo/1",
+              "media_key": "3_2127716594138882049",
+              "start": 141,
+              "url": "https://t.co/yanb5735co"
+            },
+            {
+              "display_url": "pic.x.com/yanb5735co",
+              "end": 164,
+              "expanded_url": "https://x.com/doll7799/status/2127716612916858963/photo/2",
+              "media_key": "3_2127716351104208897",
+              "start": 141,
+              "url": "https://t.co/yanb5735co"
+            },
+            {
+              "display_url": "pic.x.com/yanb5735co",
+              "end": 164,
+              "expanded_url": "https://x.com/doll7799/status/2127716612916858963/photo/3",
+              "media_key": "3_2127716351318032384",
+              "start": 141,
+              "url": "https://t.co/yanb5735co"
+            },
+            {
+              "display_url": "pic.x.com/yanb5735co",
+              "end": 164,
+              "expanded_url": "https://x.com/doll7799/status/2127716612916858963/photo/4",
+              "media_key": "3_2127716351125131264",
+              "start": 141,
+              "url": "https://t.co/yanb5735co"
+            },
+            {
+              "display_url": "pic.x.com/yanb5735co",
+              "end": 164,
+              "expanded_url": "https://x.com/doll7799/status/2127716612916858963/photo/5",
+              "media_key": "3_2127716351083237377",
+              "start": 141,
+              "url": "https://t.co/yanb5735co"
+            },
+            {
+              "display_url": "pic.x.com/yanb5735co",
+              "end": 164,
+              "expanded_url": "https://x.com/doll7799/status/2127716612916858963/photo/6",
+              "media_key": "3_2127716351150280704",
+              "start": 141,
+              "url": "https://t.co/yanb5735co"
+            },
+            {
+              "display_url": "pic.x.com/yanb5735co",
+              "end": 164,
+              "expanded_url": "https://x.com/doll7799/status/2127716612916858963/photo/7",
+              "media_key": "3_2127716351368372224",
+              "start": 141,
+              "url": "https://t.co/yanb5735co"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127716612916858963",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127716594138882049"
+          },
+          {
+            "media_key": "3_2127716351104208897"
+          },
+          {
+            "media_key": "3_2127716351318032384"
+          },
+          {
+            "media_key": "3_2127716351125131264"
+          },
+          {
+            "media_key": "3_2127716351083237377"
+          },
+          {
+            "media_key": "3_2127716351150280704"
+          },
+          {
+            "media_key": "3_2127716351368372224"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "每天都好绝望痛苦啊，跟家里人断了没有家人可以靠，我其实现在过得一点也不好，发的照片看起来很好但是我是因为在出租屋一个人太孤独抑郁了我才想出门拍照让自己忙起来，但我为了一个人租房子出门把所有喜欢的裙子贵的全卖了才换来维持自己生活的钱，现在也没有贵的东西可以卖了，我也不敢借钱因为还不起，出门也大多数都是在空调坏了很小走不动路的酒店躺着要死不活，身体难受不想浪费钱逼自己出门拍照，冬天穿一件裙子瑟瑟发抖为了出片，对我来说网上能说话的朋友就是我的全部了，我什么都没有了，但是我很笨不会说话社交维持关系，都要离开我，没钱没家人身体难受一堆病精神崩溃，不知道以后该怎么活下去了，"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1348,
+          "like_count": 24,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "每天都好绝望痛苦啊，跟家里人断了没有家人可以靠，我其实现在过得一点也不好，发的照片看起来很好但是我是因为在出租屋一个人太孤独抑郁了我才想出门拍照让自己忙起来，但我为了一个人租房子出门把所有喜欢的裙子贵的全卖了才换来维持自己生活的钱，现在也没有贵的东西可以卖了，我也不敢借钱因为还不 https://t.co/yanb5735co"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Changsha, Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.97087,
+                  28.19874
+                ],
+                "type": "Point"
+              },
+              "locality": "Changsha",
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2127735913040228396",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123406419802431489/cDKhcezR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1256,
+          "following_count": 1088,
+          "like_count": 10064,
+          "listed_count": 2,
+          "media_count": 401,
+          "tweet_count": 2979
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-04-15T07:31:54.000Z",
+        "description": "精力低很久才看一次推特私信\n小号纯碎碎念@moyueshen\n\n匿名提问 https://t.co/2lBKx6zYnz",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 20,
+                "username": "moyueshen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/ydd67887",
+                "end": 60,
+                "expanded_url": "https://ngl.link/ydd67887",
+                "start": 37,
+                "url": "https://t.co/2lBKx6zYnz"
+              }
+            ]
+          }
+        },
+        "id": "1779774601100189696",
+        "is_identity_verified": false,
+        "location": "扩列52聊一辈子天=(^.^)=",
+        "most_recent_tweet_id": "2127716612916858963",
+        "name": "yd 🕯",
+        "pinned_tweet_id": "2046660872882340270",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1779774601100189696/1758037969",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1872455514799656960/xf5T8x33_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8534,
+          "following_count": 13,
+          "like_count": 4176,
+          "listed_count": 30,
+          "media_count": 433,
+          "tweet_count": 1706
+        },
+        "url": "",
+        "username": "doll7799",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

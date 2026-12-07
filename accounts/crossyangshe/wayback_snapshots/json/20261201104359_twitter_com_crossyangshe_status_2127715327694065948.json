@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2127715297188777984",
+        "3_2127715305267036160",
+        "3_2127715315312439296"
+      ]
+    },
+    "author_id": "1561806114274287616",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2127715327694065948",
+    "created_at": "2026-12-01T10:43:59.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T11:43:59.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2127715327694065948"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/LplyWhpcGp",
+          "end": 74,
+          "expanded_url": "https://x.com/crossyangshe/status/2127715327694065948/photo/1",
+          "media_key": "3_2127715297188777984",
+          "start": 51,
+          "url": "https://t.co/LplyWhpcGp"
+        },
+        {
+          "display_url": "pic.x.com/LplyWhpcGp",
+          "end": 74,
+          "expanded_url": "https://x.com/crossyangshe/status/2127715327694065948/photo/2",
+          "media_key": "3_2127715305267036160",
+          "start": 51,
+          "url": "https://t.co/LplyWhpcGp"
+        },
+        {
+          "display_url": "pic.x.com/LplyWhpcGp",
+          "end": 74,
+          "expanded_url": "https://x.com/crossyangshe/status/2127715327694065948/photo/3",
+          "media_key": "3_2127715315312439296",
+          "start": 51,
+          "url": "https://t.co/LplyWhpcGp"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127715327694065948",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2127715297188777984"
+      },
+      {
+        "media_key": "3_2127715305267036160"
+      },
+      {
+        "media_key": "3_2127715315312439296"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "帮朋友宣传一下娃娃，需要可以去微店的“起司蛋糕社团”看看，AZ的可不也是在上面买的，做的真的很好很好 https://t.co/LplyWhpcGp"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1706,
+        "media_key": "3_2127715297188777984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYcpyigaEAAHe1s.jpg",
+        "width": 1280
+      },
+      {
+        "height": 2800,
+        "media_key": "3_2127715305267036160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYcpzAmagAAbYv-.jpg",
+        "width": 1260
+      },
+      {
+        "height": 2800,
+        "media_key": "3_2127715315312439296",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYcpzmBbMAApW5t.jpg",
+        "width": 1260
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127715297188777984",
+            "3_2127715305267036160",
+            "3_2127715315312439296"
+          ]
+        },
+        "author_id": "1561806114274287616",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127715327694065948",
+        "created_at": "2026-12-01T10:43:59.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T11:43:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127715327694065948"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LplyWhpcGp",
+              "end": 74,
+              "expanded_url": "https://x.com/crossyangshe/status/2127715327694065948/photo/1",
+              "media_key": "3_2127715297188777984",
+              "start": 51,
+              "url": "https://t.co/LplyWhpcGp"
+            },
+            {
+              "display_url": "pic.x.com/LplyWhpcGp",
+              "end": 74,
+              "expanded_url": "https://x.com/crossyangshe/status/2127715327694065948/photo/2",
+              "media_key": "3_2127715305267036160",
+              "start": 51,
+              "url": "https://t.co/LplyWhpcGp"
+            },
+            {
+              "display_url": "pic.x.com/LplyWhpcGp",
+              "end": 74,
+              "expanded_url": "https://x.com/crossyangshe/status/2127715327694065948/photo/3",
+              "media_key": "3_2127715315312439296",
+              "start": 51,
+              "url": "https://t.co/LplyWhpcGp"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127715327694065948",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127715297188777984"
+          },
+          {
+            "media_key": "3_2127715305267036160"
+          },
+          {
+            "media_key": "3_2127715315312439296"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "帮朋友宣传一下娃娃，需要可以去微店的“起司蛋糕社团”看看，AZ的可不也是在上面买的，做的真的很好很好 https://t.co/LplyWhpcGp"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Changsha, Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.97087,
+                  28.19874
+                ],
+                "type": "Point"
+              },
+              "locality": "Changsha",
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2127715327694065948",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123406419802431489/cDKhcezR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1255,
+          "following_count": 1085,
+          "like_count": 10034,
+          "listed_count": 2,
+          "media_count": 401,
+          "tweet_count": 2971
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

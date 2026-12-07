@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1561806114274287616",
+    "conversation_id": "2126651220228268158",
+    "created_at": "2026-11-28T12:15:36.000Z",
+    "display_text_range": [
+      0,
+      112
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T13:15:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126651220228268158"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1684458519582453760",
+          "start": 3,
+          "username": "Tre_moko"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126651220228268158",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126640976395686094",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Tre_moko: 100fo了，推特惯例抽个奖吧。\n奖品：国补🍥*1  (折30CNY)\n参与要求：关注+转发+评论\n开奖时间：12月1日12:00(UTC+8)\n兑奖时间：不晚于12月6日24:00(UTC+8)"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1561806114274287616",
+        "conversation_id": "2126651220228268158",
+        "created_at": "2026-11-28T12:15:36.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T13:15:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126651220228268158"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1684458519582453760",
+              "start": 3,
+              "username": "Tre_moko"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126651220228268158",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126640976395686094",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Tre_moko: 100fo了，推特惯例抽个奖吧。\n奖品：国补🍥*1  (折30CNY)\n参与要求：关注+转发+评论\n开奖时间：12月1日12:00(UTC+8)\n兑奖时间：不晚于12月6日24:00(UTC+8)"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1684458519582453760",
+        "conversation_id": "2126640976395686094",
+        "created_at": "2026-11-28T11:34:54.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T12:34:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126640976395686094"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126640976395686094",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 80,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "100fo了，推特惯例抽个奖吧。\n奖品：国补🍥*1  (折30CNY)\n参与要求：关注+转发+评论\n开奖时间：12月1日12:00(UTC+8)\n兑奖时间：不晚于12月6日24:00(UTC+8)"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2126651220228268158",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123406419802431489/cDKhcezR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1233,
+          "following_count": 1050,
+          "like_count": 9646,
+          "listed_count": 2,
+          "media_count": 386,
+          "tweet_count": 2826
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-27T07:00:04.000Z",
+        "description": "Agender-无性别\n//多元主义//温和虚无主义//技术乐观主义//\n“厌恶争执，不善言说”",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Tre_moko",
+                "end": 23,
+                "expanded_url": "http://t.me/Tre_moko",
+                "start": 0,
+                "url": "https://t.co/7DGkB3sVoC"
+              }
+            ]
+          }
+        },
+        "id": "1684458519582453760",
+        "is_identity_verified": false,
+        "location": "moko's",
+        "most_recent_tweet_id": "2126640976395686094",
+        "name": "Tre",
+        "pinned_tweet_id": "2126640976395686094",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1684458519582453760/1795831233",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118623622386548736/qH4mJtrB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 112,
+          "following_count": 334,
+          "like_count": 474,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 38
+        },
+        "url": "https://t.co/7DGkB3sVoC",
+        "username": "Tre_moko",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

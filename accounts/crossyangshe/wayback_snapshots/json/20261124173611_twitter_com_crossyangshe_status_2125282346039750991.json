@@ -1,0 +1,232 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1561806114274287616",
+    "conversation_id": "2125282346039750991",
+    "created_at": "2026-11-24T17:36:11.000Z",
+    "display_text_range": [
+      0,
+      124
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T18:36:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125282346039750991"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2096845409763377152",
+          "start": 3,
+          "username": "Xingqierdpri"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125282346039750991",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 17
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125265191080444170",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Xingqierdpri: 同类互fo互关^ω^\n500fo抽奖\n一等奖：18.8r（1/1）\n二等奖：6.6r（2/2）\n三等奖：5.2r（2/2）\n转评参加gork抽奖\n是学生没多少钱希望宝宝们多转转一点小小心意呀(⁎⁍̴̛ᴗ⁍̴̛⁎)"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1561806114274287616",
+        "conversation_id": "2125282346039750991",
+        "created_at": "2026-11-24T17:36:11.000Z",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T18:36:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125282346039750991"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2096845409763377152",
+              "start": 3,
+              "username": "Xingqierdpri"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125282346039750991",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 17
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125265191080444170",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Xingqierdpri: 同类互fo互关^ω^\n500fo抽奖\n一等奖：18.8r（1/1）\n二等奖：6.6r（2/2）\n三等奖：5.2r（2/2）\n转评参加gork抽奖\n是学生没多少钱希望宝宝们多转转一点小小心意呀(⁎⁍̴̛ᴗ⁍̴̛⁎)"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2096845409763377152",
+        "conversation_id": "2125265191080444170",
+        "created_at": "2026-11-24T16:28:01.000Z",
+        "display_text_range": [
+          0,
+          106
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T17:28:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125265191080444170"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125265191080444170",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 282,
+          "like_count": 19,
+          "quote_count": 0,
+          "reply_count": 14,
+          "retweet_count": 17
+        },
+        "reply_settings": "everyone",
+        "text": "同类互fo互关^ω^\n500fo抽奖\n一等奖：18.8r（1/1）\n二等奖：6.6r（2/2）\n三等奖：5.2r（2/2）\n转评参加gork抽奖\n是学生没多少钱希望宝宝们多转转一点小小心意呀(⁎⁍̴̛ᴗ⁍̴̛⁎)"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Changsha, Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.97087,
+                  28.19874
+                ],
+                "type": "Point"
+              },
+              "locality": "Changsha",
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2125282362074550632",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123406419802431489/cDKhcezR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1233,
+          "following_count": 1045,
+          "like_count": 9479,
+          "listed_count": 2,
+          "media_count": 380,
+          "tweet_count": 2761
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-07T06:18:47.000Z",
+        "description": "低精力不喜欢被过多打扰\n退学放养/单亲/人穷事多戾气负面多\n我有精神病冒犯到我的错\n🚪：487   真喜欢我直接私信\n小号防炸@Xueqinggsif",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 63,
+                "username": "Xueqinggsif"
+              }
+            ]
+          }
+        },
+        "id": "2096845409763377152",
+        "is_identity_verified": false,
+        "location": "地狱",
+        "most_recent_tweet_id": "2125268343439638674",
+        "name": "血清（4.0）",
+        "pinned_tweet_id": "2122030602140709241",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2096845409763377152/1793092321",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119519489448693760/fvUsFF7M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 488,
+          "following_count": 535,
+          "like_count": 6191,
+          "listed_count": 2,
+          "media_count": 211,
+          "tweet_count": 2421
+        },
+        "url": "",
+        "username": "Xingqierdpri",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

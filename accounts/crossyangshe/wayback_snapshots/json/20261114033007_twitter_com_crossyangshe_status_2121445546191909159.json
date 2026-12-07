@@ -1,0 +1,357 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2121359521734160384"
+      ],
+      "media_source_tweet_id": [
+        "2121359666727043121"
+      ]
+    },
+    "author_id": "1561806114274287616",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2121445546191909159",
+    "created_at": "2026-11-14T03:30:07.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T04:30:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121445546191909159"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1851608981271420929",
+          "start": 3,
+          "username": "niulaibaola"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/2vBe0nqRTy",
+          "end": 54,
+          "expanded_url": "https://x.com/niulaibaola/status/2121359666727043121/video/1",
+          "media_key": "13_2121359521734160384",
+          "start": 31,
+          "url": "https://t.co/2vBe0nqRTy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121445546191909159",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2121359521734160384"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 135
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121359666727043121",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @niulaibaola: 辞职后的黄仁勋...... https://t.co/2vBe0nqRTy"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 63228,
+        "height": 720,
+        "media_key": "13_2121359521734160384",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121359521734160384/img/cXqa5K_8wpn2pSKo.jpg",
+        "public_metrics": {
+          "view_count": 97028
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121359521734160384/vid/avc1/480x270/k983seLDDrmTqQRy.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121359521734160384/vid/avc1/640x360/w_GBSziT3d6Gl-Vv.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121359521734160384/vid/avc1/1280x720/mnhdASuGvLdVXHvo.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121359521734160384/pl/l6eUxaqp33EkavJG.m3u8?v=a30"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121359521734160384"
+          ],
+          "media_source_tweet_id": [
+            "2121359666727043121"
+          ]
+        },
+        "author_id": "1561806114274287616",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121445546191909159",
+        "created_at": "2026-11-14T03:30:07.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T04:30:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121445546191909159"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1851608981271420929",
+              "start": 3,
+              "username": "niulaibaola"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/2vBe0nqRTy",
+              "end": 54,
+              "expanded_url": "https://x.com/niulaibaola/status/2121359666727043121/video/1",
+              "media_key": "13_2121359521734160384",
+              "start": 31,
+              "url": "https://t.co/2vBe0nqRTy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121445546191909159",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2121359521734160384"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 135
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121359666727043121",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @niulaibaola: 辞职后的黄仁勋...... https://t.co/2vBe0nqRTy"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121359521734160384"
+          ]
+        },
+        "author_id": "1851608981271420929",
+        "conversation_id": "2121359666727043121",
+        "created_at": "2026-11-13T21:48:52.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T22:48:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121359666727043121"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/2vBe0nqRTy",
+              "end": 37,
+              "expanded_url": "https://x.com/niulaibaola/status/2121359666727043121/video/1",
+              "media_key": "13_2121359521734160384",
+              "start": 14,
+              "url": "https://t.co/2vBe0nqRTy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121359666727043121",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2121359521734160384"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 361,
+          "impression_count": 151985,
+          "like_count": 1711,
+          "quote_count": 17,
+          "reply_count": 74,
+          "retweet_count": 135
+        },
+        "reply_settings": "everyone",
+        "text": "辞职后的黄仁勋...... https://t.co/2vBe0nqRTy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Changsha, Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.97087,
+                  28.19874
+                ],
+                "type": "Point"
+              },
+              "locality": "Changsha",
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2121445546191909159",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1778090792390959104/-k1xKj1N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1158,
+          "following_count": 974,
+          "like_count": 8805,
+          "listed_count": 2,
+          "media_count": 347,
+          "tweet_count": 2472
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-30T12:56:06.000Z",
+        "description": "$大肥鱼  #deepseek\n0x22cc04d8d201eeaecbace9ce91c5ef117f167777",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 15,
+                "start": 6,
+                "tag": "deepseek"
+              }
+            ]
+          }
+        },
+        "id": "1851608981271420929",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121362951970115597",
+        "name": "焰火",
+        "pinned_tweet_id": "2118928847425159445",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1851608981271420929/1788518984",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111826165304573952/-uTKGthv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1912,
+          "following_count": 6585,
+          "like_count": 2986,
+          "listed_count": 2,
+          "media_count": 450,
+          "tweet_count": 973
+        },
+        "url": "",
+        "username": "niulaibaola",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

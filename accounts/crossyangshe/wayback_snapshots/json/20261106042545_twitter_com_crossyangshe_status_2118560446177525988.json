@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1561806114274287616",
+    "conversation_id": "2118560446177525988",
+    "created_at": "2026-11-06T04:25:45.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T05:25:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118560446177525988"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2085586578412593152",
+          "start": 3,
+          "username": "shrohaaa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118560446177525988",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2087646015394631732",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @shrohaaa: 自介呃呃呃…\n我是寒翼肆 可以叫我小寒，寒翼之类的\n初三生额对\n也是非常不知道说什么啊你们找我聊天好吗好的。\n游戏只玩决战平安京和idv\n雷点几乎没有吧反正我暂时想不起来🤪\n啥都看一点，顺眼就关注好吧\n因为这个东西我真的懒得写也不知道咋写所以我的大脑…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 720,
+        "media_key": "3_2087645965562052608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HPjO8eIagAAyWen.jpg",
+        "width": 1604
+      },
+      {
+        "height": 720,
+        "media_key": "3_2087645975447994368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HPjO9C9aAAAzH2p.jpg",
+        "width": 1604
+      },
+      {
+        "height": 2256,
+        "media_key": "3_2087645990883147776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HPjO98dbwAAkpf0.jpg",
+        "width": 2997
+      },
+      {
+        "height": 691,
+        "media_key": "3_2087646007098228736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HPjO-43aQAASHl_.jpg",
+        "width": 691
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1561806114274287616",
+        "conversation_id": "2118560446177525988",
+        "created_at": "2026-11-06T04:25:45.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T05:25:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118560446177525988"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2085586578412593152",
+              "start": 3,
+              "username": "shrohaaa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118560446177525988",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2087646015394631732",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @shrohaaa: 自介呃呃呃…\n我是寒翼肆 可以叫我小寒，寒翼之类的\n初三生额对\n也是非常不知道说什么啊你们找我聊天好吗好的。\n游戏只玩决战平安京和idv\n雷点几乎没有吧反正我暂时想不起来🤪\n啥都看一点，顺眼就关注好吧\n因为这个东西我真的懒得写也不知道咋写所以我的大脑…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2087645965562052608",
+            "3_2087645975447994368",
+            "3_2087645990883147776",
+            "3_2087646007098228736"
+          ]
+        },
+        "author_id": "2085586578412593152",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2087646015394631732",
+        "created_at": "2026-08-12T21:02:51.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-12T22:02:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2087646015394631732"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VeLnKotQ7K",
+              "end": 169,
+              "expanded_url": "https://x.com/shrohaaa/status/2087646015394631732/photo/1",
+              "media_key": "3_2087645965562052608",
+              "start": 146,
+              "url": "https://t.co/VeLnKotQ7K"
+            },
+            {
+              "display_url": "pic.x.com/VeLnKotQ7K",
+              "end": 169,
+              "expanded_url": "https://x.com/shrohaaa/status/2087646015394631732/photo/1",
+              "media_key": "3_2087645975447994368",
+              "start": 146,
+              "url": "https://t.co/VeLnKotQ7K"
+            },
+            {
+              "display_url": "pic.x.com/VeLnKotQ7K",
+              "end": 169,
+              "expanded_url": "https://x.com/shrohaaa/status/2087646015394631732/photo/1",
+              "media_key": "3_2087645990883147776",
+              "start": 146,
+              "url": "https://t.co/VeLnKotQ7K"
+            },
+            {
+              "display_url": "pic.x.com/VeLnKotQ7K",
+              "end": 169,
+              "expanded_url": "https://x.com/shrohaaa/status/2087646015394631732/photo/1",
+              "media_key": "3_2087646007098228736",
+              "start": 146,
+              "url": "https://t.co/VeLnKotQ7K"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2087646015394631732",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2087645965562052608"
+          },
+          {
+            "media_key": "3_2087645975447994368"
+          },
+          {
+            "media_key": "3_2087645990883147776"
+          },
+          {
+            "media_key": "3_2087646007098228736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1212,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 7,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "自介呃呃呃…\n我是寒翼肆 可以叫我小寒，寒翼之类的\n初三生额对\n也是非常不知道说什么啊你们找我聊天好吗好的。\n游戏只玩决战平安京和idv\n雷点几乎没有吧反正我暂时想不起来🤪\n啥都看一点，顺眼就关注好吧\n因为这个东西我真的懒得写也不知道咋写所以我的大脑仿佛消失了…\n然后就是放个zsm乞讨呀🥺 https://t.co/VeLnKotQ7K"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Changsha, Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.97087,
+                  28.19874
+                ],
+                "type": "Point"
+              },
+              "locality": "Changsha",
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2118560446177525988",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1778090792390959104/-k1xKj1N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1132,
+          "following_count": 948,
+          "like_count": 8581,
+          "listed_count": 2,
+          "media_count": 331,
+          "tweet_count": 2358
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-07T04:40:54.000Z",
+        "description": "",
+        "id": "2085586578412593152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116202095573696878",
+        "name": "寒翼肆",
+        "pinned_tweet_id": "2087646015394631732",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2085586578412593152/1786078319",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085589745409949696/oYXwCpna_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 56,
+          "following_count": 26,
+          "like_count": 1561,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 82
+        },
+        "url": "",
+        "username": "shrohaaa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1561806114274287616",
+    "conversation_id": "2117306428201558153",
+    "created_at": "2026-11-06T14:59:45.000Z",
+    "display_text_range": [
+      10,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T15:59:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118719994100093306"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1133938939184726016",
+          "start": 0,
+          "username": "jxmo1141"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118719994100093306",
+    "in_reply_to_user_id": "1133938939184726016",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117306428201558153",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jxmo1141 洛天依很萌呀≧▽≦"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1280,
+        "media_key": "3_2117306396752687104",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWIu8ysbMAAsApe.jpg",
+        "width": 1280
+      },
+      {
+        "height": 1920,
+        "media_key": "3_2117306405434871808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWIu9TCa0AA__dq.jpg",
+        "width": 1081
+      },
+      {
+        "height": 3962,
+        "media_key": "3_2117306413852844033",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWIu9yZa4AEGDvw.jpg",
+        "width": 2735
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1561806114274287616",
+        "conversation_id": "2117306428201558153",
+        "created_at": "2026-11-06T14:59:45.000Z",
+        "display_text_range": [
+          10,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T15:59:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118719994100093306"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1133938939184726016",
+              "start": 0,
+              "username": "jxmo1141"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118719994100093306",
+        "in_reply_to_user_id": "1133938939184726016",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117306428201558153",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jxmo1141 洛天依很萌呀≧▽≦"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117306396752687104",
+            "3_2117306405434871808",
+            "3_2117306413852844033"
+          ]
+        },
+        "author_id": "1133938939184726016",
+        "conversation_id": "2117306428201558153",
+        "created_at": "2026-11-02T17:22:44.000Z",
+        "display_text_range": [
+          0,
+          155
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T18:22:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117306428201558153"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "NGL: Anonymous Q&A",
+              "display_url": "ngl.link/jxmo1141",
+              "end": 152,
+              "expanded_url": "https://ngl.link/jxmo1141",
+              "images": [
+                {
+                  "height": 785,
+                  "url": "https://pbs.twimg.com/news_img/2117306480236154880/cHCk442R?format=jpg&name=orig",
+                  "width": 1500
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2117306480236154880/cHCk442R?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 129,
+              "status": 200,
+              "title": "@jxmo1141: Send me anonymous messages!",
+              "unwound_url": "https://ngl.link/jxmo1141",
+              "url": "https://t.co/ZU8lnpECrq"
+            },
+            {
+              "display_url": "pic.x.com/kWLmgNwjWr",
+              "end": 179,
+              "expanded_url": "https://x.com/jxmo1141/status/2117306428201558153/photo/1",
+              "media_key": "3_2117306396752687104",
+              "start": 156,
+              "url": "https://t.co/kWLmgNwjWr"
+            },
+            {
+              "display_url": "pic.x.com/kWLmgNwjWr",
+              "end": 179,
+              "expanded_url": "https://x.com/jxmo1141/status/2117306428201558153/photo/1",
+              "media_key": "3_2117306405434871808",
+              "start": 156,
+              "url": "https://t.co/kWLmgNwjWr"
+            },
+            {
+              "display_url": "pic.x.com/kWLmgNwjWr",
+              "end": 179,
+              "expanded_url": "https://x.com/jxmo1141/status/2117306428201558153/photo/1",
+              "media_key": "3_2117306413852844033",
+              "start": 156,
+              "url": "https://t.co/kWLmgNwjWr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117306428201558153",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117306396752687104"
+          },
+          {
+            "media_key": "3_2117306405434871808"
+          },
+          {
+            "media_key": "3_2117306413852844033"
+          }
+        ],
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jxmo1141",
+                "end": 148,
+                "expanded_url": "http://ngl.link/jxmo1141",
+                "start": 125,
+                "url": "https://t.co/Z4lQCohAwO"
+              },
+              {
+                "display_url": "t.me/JxMo1141",
+                "end": 217,
+                "expanded_url": "http://t.me/JxMo1141",
+                "start": 194,
+                "url": "https://t.co/TJVqOq9KuZ"
+              }
+            ]
+          },
+          "text": "☆:.｡. 这里是介墨！.｡.:☆\n\n🏳️‍⚧️ 🍥 半个家长党！\n\n过气P主｜低质量coser｜化妆学习中｜酒！\n缚 & 被缚｜白日梦想家｜INFP｜O！\n\n喜欢甜食🍰 要喝葡萄冰萃美式☕\n\n洛天依｜锦依卫十周年达成！\n\n💌 欢迎来玩！\nNGL: https://t.co/Z4lQCohAwO\n\n🫂 如果你想找个人陪伴、聊天、吐槽，也欢迎来找我哇！介墨一直都在！\nTelegram: https://t.co/TJVqOq9KuZ\n\n🌱 同类互fo！\n❌ 币圈｜sese｜默认不回fo\n可以小窗戳一下看看是不是真人哇......\n\n💖 直fo是因为喜欢你(¯︶¯)\n（（愿未来如你所愿））"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1844,
+          "like_count": 70,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "☆:.｡. 这里是介墨！.｡.:☆\n\n🏳️‍⚧️ 🍥 半个家长党！\n\n过气P主｜低质量coser｜化妆学习中｜酒！\n缚 &amp; 被缚｜白日梦想家｜INFP｜O！\n\n喜欢甜食🍰 要喝葡萄冰萃美式☕\n\n洛天依｜锦依卫十周年达成！\n\n💌 欢迎来玩！\nNGL: https://t.co/ZU8lnpECrq\n\n🫂 https://t.co/kWLmgNwjWr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Changsha, Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.97087,
+                  28.19874
+                ],
+                "type": "Point"
+              },
+              "locality": "Changsha",
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2118719994100093306",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1778090792390959104/-k1xKj1N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1136,
+          "following_count": 948,
+          "like_count": 8622,
+          "listed_count": 2,
+          "media_count": 334,
+          "tweet_count": 2372
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-05-30T03:31:25.000Z",
+        "description": "👋嗨！这里是介墨！！！\n介于黑白之间，做自己精致的灰！！！\n一般是日常、幻想、一些碎碎念和不方便让现生朋友知道的真心话，然后会有一部分负能量的帖子对不起。\n希望可以多聊聊天交朋友哇！也可以小窗私聊我呀！",
+        "id": "1133938939184726016",
+        "is_identity_verified": false,
+        "location": "希望是你心里",
+        "most_recent_tweet_id": "2118712775124119963",
+        "name": "没有蓝莓也没有酒",
+        "pinned_tweet_id": "2117306428201558153",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1133938939184726016/1781012692",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118306146373234688/lA9Ia9uM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 720,
+          "following_count": 724,
+          "like_count": 4459,
+          "listed_count": 0,
+          "media_count": 75,
+          "tweet_count": 1598
+        },
+        "url": "",
+        "username": "jxmo1141",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

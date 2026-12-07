@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1561806114274287616",
+    "conversation_id": "2121494731205312530",
+    "created_at": "2026-11-14T13:52:02.000Z",
+    "display_text_range": [
+      10,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T14:52:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121602057199100029"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2096841020331978753",
+          "start": 0,
+          "username": "x1wtgywb"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121602057199100029",
+    "in_reply_to_user_id": "2096841020331978753",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121599659093393529",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@x1wtgywb 谢谢你已经知道了｡°(°.◜ᯅ◝°)°｡"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1792,
+        "media_key": "3_2121599645944360960",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXFvoyQbsAAU-lS.jpg",
+        "width": 828
+      },
+      {
+        "height": 1792,
+        "media_key": "3_2121599645923348480",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXFvoyLbEAAGhVB.jpg",
+        "width": 828
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1561806114274287616",
+        "conversation_id": "2121494731205312530",
+        "created_at": "2026-11-14T13:52:02.000Z",
+        "display_text_range": [
+          10,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T14:52:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121602057199100029"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2096841020331978753",
+              "start": 0,
+              "username": "x1wtgywb"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121602057199100029",
+        "in_reply_to_user_id": "2096841020331978753",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121599659093393529",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@x1wtgywb 谢谢你已经知道了｡°(°.◜ᯅ◝°)°｡"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121599645944360960",
+            "3_2121599645923348480"
+          ]
+        },
+        "author_id": "2096841020331978753",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121494731205312530",
+        "created_at": "2026-11-14T13:42:30.000Z",
+        "display_text_range": [
+          13,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T14:42:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121599659093393529"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1561806114274287616",
+              "start": 0,
+              "username": "crossyangshe"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/p4UXCIJJuB",
+              "end": 37,
+              "expanded_url": "https://x.com/x1wtgywb/status/2121599659093393529/photo/1",
+              "media_key": "3_2121599645944360960",
+              "start": 14,
+              "url": "https://t.co/p4UXCIJJuB"
+            },
+            {
+              "display_url": "pic.x.com/p4UXCIJJuB",
+              "end": 37,
+              "expanded_url": "https://x.com/x1wtgywb/status/2121599659093393529/photo/2",
+              "media_key": "3_2121599645923348480",
+              "start": 14,
+              "url": "https://t.co/p4UXCIJJuB"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121599659093393529",
+        "in_reply_to_user_id": "1561806114274287616",
+        "lang": "qme",
+        "media_metadata": [
+          {
+            "media_key": "3_2121599645944360960"
+          },
+          {
+            "media_key": "3_2121599645923348480"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121494731205312530",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@crossyangshe https://t.co/p4UXCIJJuB"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Changsha, Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.97087,
+                  28.19874
+                ],
+                "type": "Point"
+              },
+              "locality": "Changsha",
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2121602057199100029",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1778090792390959104/-k1xKj1N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1166,
+          "following_count": 983,
+          "like_count": 8965,
+          "listed_count": 2,
+          "media_count": 359,
+          "tweet_count": 2536
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-07T06:01:47.000Z",
+        "description": "🦌@serum_madn43270\nhe/him｜↘️｜精神障害日子人\n💊🔪🩸🚬🍺WARNING",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 17,
+                "start": 1,
+                "username": "serum_madn43270"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/x1wtg6b",
+                "end": 23,
+                "expanded_url": "https://ngl.link/x1wtg6b",
+                "start": 0,
+                "url": "https://t.co/yXTFR9o0x8"
+              }
+            ]
+          }
+        },
+        "id": "2096841020331978753",
+        "is_identity_verified": false,
+        "location": "账号内容均由ai生成",
+        "most_recent_tweet_id": "2121599659093393529",
+        "name": "叉1",
+        "pinned_tweet_id": "2117847243504095382",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2096841020331978753/1790229652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116680773436932096/dl7cfHEa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 128,
+          "following_count": 299,
+          "like_count": 4062,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 2236
+        },
+        "url": "https://t.co/yXTFR9o0x8",
+        "username": "x1wtgywb",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

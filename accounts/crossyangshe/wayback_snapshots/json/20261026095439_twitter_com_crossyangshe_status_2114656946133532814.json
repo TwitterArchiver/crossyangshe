@@ -1,0 +1,223 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1561806114274287616",
+    "conversation_id": "2114372445562077672",
+    "created_at": "2026-10-26T09:54:39.000Z",
+    "display_text_range": [
+      11,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T10:54:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114656946133532814"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2065271115375841280",
+          "start": 0,
+          "username": "Shukeplay"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114656946133532814",
+    "in_reply_to_user_id": "2065271115375841280",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114372445562077672",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Shukeplay 先把规矩立住，这工资才能发了不烧心"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1561806114274287616",
+        "conversation_id": "2114372445562077672",
+        "created_at": "2026-10-26T09:54:39.000Z",
+        "display_text_range": [
+          11,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T10:54:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114656946133532814"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2065271115375841280",
+              "start": 0,
+              "username": "Shukeplay"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114656946133532814",
+        "in_reply_to_user_id": "2065271115375841280",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114372445562077672",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Shukeplay 先把规矩立住，这工资才能发了不烧心"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2065271115375841280",
+        "conversation_id": "2114372445562077672",
+        "created_at": "2026-10-25T15:04:08.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T16:04:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114372445562077672"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2114372445562077672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我们经理一个月工资9600，上个月被别的公司挖走，对方直接开到18000。他没立刻走，先找老板谈涨薪。\n\n老板说今年效益普通，没法单独给他加薪，过了几天他就提了离职，老板也没挽留。\n\n当时我们全部门都以为，经理就是狮子大开口，老板肯定很快就能招到新人顶替，结果一个月过去了，新来的经理到岗，我们才知道，老板给新人开的工资是20000，比当初挖走经理的公司还多2000。\n\n我们都私下说老板太拎不清了，原来经理在这里干了五年，手里握着所有核心客户资源，还把部门从3个人带到15个人，每年给公司创造的利润都过千万，五年间老板只给他涨过一次薪，一次涨了500块。\n\n这次外面挖他，他愿意留下来谈，其实就是想留个台阶，只要老板给他涨到15000，比外面少3000他都愿意干。\n\n结果老板倒好，说什么公司有薪资体系，不能破坏规则给你单独涨，还说什么不想干就走，公司离了谁都转。\n\n结果呢，新人刚接手，一堆老客户不认识新人，都打电话给原来的经理，经理现在在对面公司，直接把客户都挖走了小一半。\n\n光是这个月的订单，就比上个月少了三分之一，损失都快百万了。昨天开会老板还发火，说我们部门留不住客户。\n\n没人敢说话，其实大家心里都清楚:不是员工留不住，是老板你太贪心。真正能给公司赚钱的骨干，主动找你涨薪，你舍不得那几千块，等人家走了你花双倍的钱去招新人，还丢了客户，这不是活该吗？\n\n很多老板都有这个毛病:只会给新人涨工资，永远亏待老人。老员工帮你打江山，你说要讲情怀讲奉献，等人家走了，你才愿意出高价买教训， 可丢了的客户、散了的人心，哪是高价能买回来的？\n\n我们经理走之前跟我们说，他不是差那几千块，就是寒心。干了五年，创造那么多利润， 连5000块的涨薪都舍不得，那他为啥不走呢？\n\n现在老板天天对着空空的客户名单发愁，到处托人劝经理回来，经理直接回:不用了，现在新公司给我开18000，比原来多一倍，我干得挺开心。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 64,
+          "impression_count": 231985,
+          "like_count": 462,
+          "quote_count": 1,
+          "reply_count": 75,
+          "retweet_count": 18
+        },
+        "reply_settings": "everyone",
+        "text": "我们经理一个月工资9600，上个月被别的公司挖走，对方直接开到18000。他没立刻走，先找老板谈涨薪。\n\n老板说今年效益普通，没法单独给他加薪，过了几天他就提了离职，老板也没挽留。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Changsha, Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.97087,
+                  28.19874
+                ],
+                "type": "Point"
+              },
+              "locality": "Changsha",
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2114656946133532814",
+        "name": "AZ.",
+        "pinned_tweet_id": "2085780050759328158",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1778090792390959104/-k1xKj1N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 922,
+          "following_count": 813,
+          "like_count": 8126,
+          "listed_count": 2,
+          "media_count": 286,
+          "tweet_count": 2093
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-12T03:16:37.000Z",
+        "description": "“自由设计师｜菜鸡钓鱼佬🎣｜和两只狗狗的治愈日常🐶｜记录没啥激情但很开心的小日子”｜分享搞笑🤪",
+        "id": "2065271115375841280",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114647144116433325",
+        "name": "Shuke",
+        "pinned_tweet_id": "2112540132704460960",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2065271115375841280/1783915968",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2069300068575055872/-D32iWWN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9926,
+          "following_count": 9613,
+          "like_count": 1337,
+          "listed_count": 4,
+          "media_count": 545,
+          "tweet_count": 4348
+        },
+        "url": "",
+        "username": "Shukeplay",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

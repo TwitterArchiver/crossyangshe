@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1561806114274287616",
+    "conversation_id": "2127849389041533043",
+    "created_at": "2026-12-02T07:21:51.000Z",
+    "display_text_range": [
+      13,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T08:21:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128026845010657689"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2074004771091156992",
+          "start": 0,
+          "username": "Daybybreak_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128026845010657689",
+    "in_reply_to_user_id": "2074004771091156992",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127849389041533043",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Daybybreak_ 好厉害！"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2127849379960885248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYejvLwakAABz8d.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2127849379973439488",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYejvLzaIAAugyc.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1561806114274287616",
+        "conversation_id": "2127849389041533043",
+        "created_at": "2026-12-02T07:21:51.000Z",
+        "display_text_range": [
+          13,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T08:21:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128026845010657689"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2074004771091156992",
+              "start": 0,
+              "username": "Daybybreak_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128026845010657689",
+        "in_reply_to_user_id": "2074004771091156992",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127849389041533043",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Daybybreak_ 好厉害！"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127849379960885248",
+            "3_2127849379973439488"
+          ]
+        },
+        "author_id": "2074004771091156992",
+        "conversation_id": "2127849389041533043",
+        "created_at": "2026-12-01T19:36:42.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T20:36:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127849389041533043"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7lsWu940dP",
+              "end": 33,
+              "expanded_url": "https://x.com/Daybybreak_/status/2127849389041533043/photo/1",
+              "media_key": "3_2127849379960885248",
+              "start": 10,
+              "url": "https://t.co/7lsWu940dP"
+            },
+            {
+              "display_url": "pic.x.com/7lsWu940dP",
+              "end": 33,
+              "expanded_url": "https://x.com/Daybybreak_/status/2127849389041533043/photo/2",
+              "media_key": "3_2127849379973439488",
+              "start": 10,
+              "url": "https://t.co/7lsWu940dP"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127849389041533043",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127849379960885248"
+          },
+          {
+            "media_key": "3_2127849379973439488"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 760,
+          "like_count": 14,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "到达幸福的顶峰👊😇 https://t.co/7lsWu940dP"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Changsha, Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.97087,
+                  28.19874
+                ],
+                "type": "Point"
+              },
+              "locality": "Changsha",
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2128026845010657689",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123406419802431489/cDKhcezR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1264,
+          "following_count": 1089,
+          "like_count": 10099,
+          "listed_count": 2,
+          "media_count": 405,
+          "tweet_count": 3001
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-06T05:38:31.000Z",
+        "description": "#悲莫悲兮生别离 #游离性意识体 #恶劣的性格和刺人的话 #永不回头的路和虚掷一生的雪",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 8,
+                "start": 0,
+                "tag": "悲莫悲兮生别离"
+              },
+              {
+                "end": 16,
+                "start": 9,
+                "tag": "游离性意识体"
+              },
+              {
+                "end": 28,
+                "start": 17,
+                "tag": "恶劣的性格和刺人的话"
+              },
+              {
+                "end": 43,
+                "start": 29,
+                "tag": "永不回头的路和虚掷一生的雪"
+              }
+            ]
+          }
+        },
+        "id": "2074004771091156992",
+        "is_identity_verified": false,
+        "location": "梦",
+        "most_recent_tweet_id": "2128016142505803941",
+        "name": "生別離",
+        "pinned_tweet_id": "2111649185107984488",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2074004771091156992/1785918264",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122590017054982144/SUDTZ2WU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 212,
+          "following_count": 161,
+          "like_count": 1128,
+          "listed_count": 0,
+          "media_count": 97,
+          "tweet_count": 1400
+        },
+        "url": "",
+        "username": "Daybybreak_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

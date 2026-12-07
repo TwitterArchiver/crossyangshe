@@ -1,0 +1,273 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2119670365681336320",
+        "3_2119670372908060672",
+        "3_2119670379686035456",
+        "3_2119670386392748032"
+      ]
+    },
+    "author_id": "1561806114274287616",
+    "conversation_id": "2119670396324921384",
+    "created_at": "2026-11-09T05:56:18.000Z",
+    "display_text_range": [
+      0,
+      96
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T06:56:18.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2119670396324921384"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/e58ltwRcId",
+          "end": 120,
+          "expanded_url": "https://x.com/crossyangshe/status/2119670396324921384/photo/1",
+          "media_key": "3_2119670365681336320",
+          "start": 97,
+          "url": "https://t.co/e58ltwRcId"
+        },
+        {
+          "display_url": "pic.x.com/e58ltwRcId",
+          "end": 120,
+          "expanded_url": "https://x.com/crossyangshe/status/2119670396324921384/photo/1",
+          "media_key": "3_2119670372908060672",
+          "start": 97,
+          "url": "https://t.co/e58ltwRcId"
+        },
+        {
+          "display_url": "pic.x.com/e58ltwRcId",
+          "end": 120,
+          "expanded_url": "https://x.com/crossyangshe/status/2119670396324921384/photo/1",
+          "media_key": "3_2119670379686035456",
+          "start": 97,
+          "url": "https://t.co/e58ltwRcId"
+        },
+        {
+          "display_url": "pic.x.com/e58ltwRcId",
+          "end": 120,
+          "expanded_url": "https://x.com/crossyangshe/status/2119670396324921384/photo/1",
+          "media_key": "3_2119670386392748032",
+          "start": 97,
+          "url": "https://t.co/e58ltwRcId"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119670396324921384",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2119670365681336320"
+      },
+      {
+        "media_key": "3_2119670372908060672"
+      },
+      {
+        "media_key": "3_2119670379686035456"
+      },
+      {
+        "media_key": "3_2119670386392748032"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "谢谢你们给AZ的钱，精神状态很不好，现在完全也不敢出门去吃东西，有些没有放出来感谢的AZ也很感谢你们，想买棉絮塞被子里面或者买点毛衣因为太冷太冷了好想逃离这里但是也需要钱现在下楼都做不到好难受 https://t.co/e58ltwRcId"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1354,
+        "media_key": "3_2119670365681336320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWqU95NbwAAQI-K.jpg",
+        "width": 1260
+      },
+      {
+        "height": 1317,
+        "media_key": "3_2119670372908060672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWqU-UIa0AAlz2L.jpg",
+        "width": 1260
+      },
+      {
+        "height": 1509,
+        "media_key": "3_2119670379686035456",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWqU-tYagAAEJK1.jpg",
+        "width": 1260
+      },
+      {
+        "height": 2800,
+        "media_key": "3_2119670386392748032",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWqU_GXa0AApEE5.jpg",
+        "width": 1260
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119670365681336320",
+            "3_2119670372908060672",
+            "3_2119670379686035456",
+            "3_2119670386392748032"
+          ]
+        },
+        "author_id": "1561806114274287616",
+        "conversation_id": "2119670396324921384",
+        "created_at": "2026-11-09T05:56:18.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T06:56:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119670396324921384"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/e58ltwRcId",
+              "end": 120,
+              "expanded_url": "https://x.com/crossyangshe/status/2119670396324921384/photo/1",
+              "media_key": "3_2119670365681336320",
+              "start": 97,
+              "url": "https://t.co/e58ltwRcId"
+            },
+            {
+              "display_url": "pic.x.com/e58ltwRcId",
+              "end": 120,
+              "expanded_url": "https://x.com/crossyangshe/status/2119670396324921384/photo/1",
+              "media_key": "3_2119670372908060672",
+              "start": 97,
+              "url": "https://t.co/e58ltwRcId"
+            },
+            {
+              "display_url": "pic.x.com/e58ltwRcId",
+              "end": 120,
+              "expanded_url": "https://x.com/crossyangshe/status/2119670396324921384/photo/1",
+              "media_key": "3_2119670379686035456",
+              "start": 97,
+              "url": "https://t.co/e58ltwRcId"
+            },
+            {
+              "display_url": "pic.x.com/e58ltwRcId",
+              "end": 120,
+              "expanded_url": "https://x.com/crossyangshe/status/2119670396324921384/photo/1",
+              "media_key": "3_2119670386392748032",
+              "start": 97,
+              "url": "https://t.co/e58ltwRcId"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119670396324921384",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119670365681336320"
+          },
+          {
+            "media_key": "3_2119670372908060672"
+          },
+          {
+            "media_key": "3_2119670379686035456"
+          },
+          {
+            "media_key": "3_2119670386392748032"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "谢谢你们给AZ的钱，精神状态很不好，现在完全也不敢出门去吃东西，有些没有放出来感谢的AZ也很感谢你们，想买棉絮塞被子里面或者买点毛衣因为太冷太冷了好想逃离这里但是也需要钱现在下楼都做不到好难受 https://t.co/e58ltwRcId"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Changsha, Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.97087,
+                  28.19874
+                ],
+                "type": "Point"
+              },
+              "locality": "Changsha",
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2119670396324921384",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1778090792390959104/-k1xKj1N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1143,
+          "following_count": 954,
+          "like_count": 8684,
+          "listed_count": 2,
+          "media_count": 341,
+          "tweet_count": 2419
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

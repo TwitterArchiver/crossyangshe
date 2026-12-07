@@ -1,0 +1,400 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1561806114274287616",
+    "conversation_id": "2116476862549647750",
+    "created_at": "2026-10-31T10:26:51.000Z",
+    "display_text_range": [
+      0,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T11:26:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116476989439922609"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2088863360477782016",
+          "start": 0,
+          "username": "LMSTARLIGHT06"
+        },
+        {
+          "end": 25,
+          "id": "1981159244948000768",
+          "start": 15,
+          "username": "FFMMapple"
+        },
+        {
+          "end": 38,
+          "id": "2046117898377379840",
+          "start": 26,
+          "username": "kawaii_imai"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116476989439922609",
+    "in_reply_to_user_id": "1561806114274287616",
+    "lang": "qam",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116476862549647750",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@LMSTARLIGHT06 @FFMMapple @kawaii_imai"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2800,
+        "media_key": "3_2116476798175412225",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV88bzKaAAESGvw.jpg",
+        "width": 1260
+      },
+      {
+        "height": 2800,
+        "media_key": "3_2116476805821747200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV88cPpb0AADwmA.jpg",
+        "width": 1260
+      },
+      {
+        "height": 2800,
+        "media_key": "3_2116476855998144512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV88fKka4AASyZr.jpg",
+        "width": 1260
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1561806114274287616",
+        "conversation_id": "2116476862549647750",
+        "created_at": "2026-10-31T10:26:51.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T11:26:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116476989439922609"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2088863360477782016",
+              "start": 0,
+              "username": "LMSTARLIGHT06"
+            },
+            {
+              "end": 25,
+              "id": "1981159244948000768",
+              "start": 15,
+              "username": "FFMMapple"
+            },
+            {
+              "end": 38,
+              "id": "2046117898377379840",
+              "start": 26,
+              "username": "kawaii_imai"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116476989439922609",
+        "in_reply_to_user_id": "1561806114274287616",
+        "lang": "qam",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116476862549647750",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LMSTARLIGHT06 @FFMMapple @kawaii_imai"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116476798175412225",
+            "3_2116476805821747200",
+            "3_2116476855998144512"
+          ]
+        },
+        "author_id": "1561806114274287616",
+        "conversation_id": "2116476862549647750",
+        "created_at": "2026-10-31T10:26:20.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T11:26:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116476862549647750"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/J4G1gFPv7v",
+              "end": 73,
+              "expanded_url": "https://x.com/crossyangshe/status/2116476862549647750/photo/1",
+              "media_key": "3_2116476798175412225",
+              "start": 50,
+              "url": "https://t.co/J4G1gFPv7v"
+            },
+            {
+              "display_url": "pic.x.com/J4G1gFPv7v",
+              "end": 73,
+              "expanded_url": "https://x.com/crossyangshe/status/2116476862549647750/photo/1",
+              "media_key": "3_2116476805821747200",
+              "start": 50,
+              "url": "https://t.co/J4G1gFPv7v"
+            },
+            {
+              "display_url": "pic.x.com/J4G1gFPv7v",
+              "end": 73,
+              "expanded_url": "https://x.com/crossyangshe/status/2116476862549647750/photo/1",
+              "media_key": "3_2116476855998144512",
+              "start": 50,
+              "url": "https://t.co/J4G1gFPv7v"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116476862549647750",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116476798175412225"
+          },
+          {
+            "media_key": "3_2116476805821747200"
+          },
+          {
+            "media_key": "3_2116476855998144512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "一等奖：暗适应（键盘）\n二等奖：ffmm（兔兔）\n三等奖：兰（徽章）\n不行了，不行了，快点抽了得了 https://t.co/J4G1gFPv7v"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Changsha, Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.97087,
+                  28.19874
+                ],
+                "type": "Point"
+              },
+              "locality": "Changsha",
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2116476989439922609",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1778090792390959104/-k1xKj1N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1101,
+          "following_count": 915,
+          "like_count": 8377,
+          "listed_count": 2,
+          "media_count": 312,
+          "tweet_count": 2233
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-16T05:42:30.000Z",
+        "description": "原账号@STARLIGHT060911\n持证MTF｜hrt开始于2025/12/5｜人生进度：??%｜生产日期2006/9｜初中学历｜177cm/69kg｜同类互fo｜现居地:Shanghai•China｜tg:https://t.co/P12rQp8DTz",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 3,
+                "username": "STARLIGHT060911"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/NewLightAsia",
+                "end": 129,
+                "expanded_url": "http://t.me/NewLightAsia",
+                "start": 106,
+                "url": "https://t.co/P12rQp8DTz"
+              }
+            ]
+          }
+        },
+        "id": "2088863360477782016",
+        "is_identity_verified": false,
+        "location": "Hong Kong",
+        "most_recent_tweet_id": "2116474529837175226",
+        "name": "LonelyMoon·暗适应",
+        "pinned_tweet_id": "2092139365564895438",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2088863360477782016/1786859070",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091800067661582336/z_RbMm34_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 149,
+          "following_count": 255,
+          "like_count": 3360,
+          "listed_count": 0,
+          "media_count": 73,
+          "tweet_count": 708
+        },
+        "url": "",
+        "username": "LMSTARLIGHT06",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-23T00:42:35.000Z",
+        "description": "我是毛毛，我很可爱，我不哈气，如果你喜欢我，那我也喜欢你\n可私我互fo\n晚上或者凌晨超级困的时候，在线也不会回消息，所以不要见怪，第2天看到都会回\n不要骂我我是一只猫我听不懂（也有可能是网络天使吧）\n支持任何人以任何方式私我聊天，就算你的私信达到上限了，也可以随便挑一个我的帖子和我聊天，尴尬也没事，因为我也尴尬（）",
+        "id": "1981159244948000768",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116470833141133675",
+        "name": "FFMM",
+        "pinned_tweet_id": "2115467772763467873",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1981159244948000768/1763390915",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115396965529956352/rnXF_WQW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 66,
+          "following_count": 165,
+          "like_count": 516,
+          "listed_count": 0,
+          "media_count": 28,
+          "tweet_count": 617
+        },
+        "url": "",
+        "username": "FFMMapple",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-20T06:46:12.000Z",
+        "description": "=小兰/07/🔪💊/同类互fo",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/lan33806",
+                "end": 23,
+                "expanded_url": "https://ngl.link/lan33806",
+                "start": 0,
+                "url": "https://t.co/8Zf5ovcSut"
+              }
+            ]
+          }
+        },
+        "id": "2046117898377379840",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116322044325597633",
+        "name": "兰",
+        "pinned_tweet_id": "2068638722082709781",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2046117898377379840/1776667808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2046118655868768256/mRYfjUzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 347,
+          "following_count": 368,
+          "like_count": 2545,
+          "listed_count": 0,
+          "media_count": 22,
+          "tweet_count": 795
+        },
+        "url": "https://t.co/8Zf5ovcSut",
+        "username": "kawaii_imai",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

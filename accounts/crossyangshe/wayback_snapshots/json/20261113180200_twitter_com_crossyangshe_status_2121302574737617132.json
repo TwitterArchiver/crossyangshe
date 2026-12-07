@@ -1,0 +1,331 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1561806114274287616",
+    "conversation_id": "2121268273488769439",
+    "created_at": "2026-11-13T18:02:00.000Z",
+    "display_text_range": [
+      31,
+      35
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T19:02:00.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121302574737617132"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1545801302617116672",
+          "start": 0,
+          "username": "Minecraftxfj"
+        },
+        {
+          "end": 30,
+          "id": "2098768675818119168",
+          "start": 14,
+          "username": "IrisDream_Cubic"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121302574737617132",
+    "in_reply_to_user_id": "1545801302617116672",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121268273488769439",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Minecraftxfj @IrisDream_Cubic 哪里有群"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1080,
+        "media_key": "3_2121268261522436096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXBCPrFa8AANAtU.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1561806114274287616",
+        "conversation_id": "2121268273488769439",
+        "created_at": "2026-11-13T18:02:00.000Z",
+        "display_text_range": [
+          31,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T19:02:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121302574737617132"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1545801302617116672",
+              "start": 0,
+              "username": "Minecraftxfj"
+            },
+            {
+              "end": 30,
+              "id": "2098768675818119168",
+              "start": 14,
+              "username": "IrisDream_Cubic"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121302574737617132",
+        "in_reply_to_user_id": "1545801302617116672",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121268273488769439",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Minecraftxfj @IrisDream_Cubic 哪里有群"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121268261522436096"
+          ]
+        },
+        "author_id": "1545801302617116672",
+        "conversation_id": "2121268273488769439",
+        "created_at": "2026-11-13T15:45:42.000Z",
+        "display_text_range": [
+          0,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T16:45:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121268273488769439"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vpIhRYV3vM",
+              "end": 128,
+              "expanded_url": "https://x.com/Minecraftxfj/status/2121268273488769439/photo/1",
+              "media_key": "3_2121268261522436096",
+              "start": 105,
+              "url": "https://t.co/vpIhRYV3vM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121268273488769439",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2121268261522436096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 355,
+          "like_count": 19,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "QQ 群组公告：\n\n群主患有较严重的精神疾病，且近期压力较大，精神状态不稳定，失忆、梦游、惊恐等情况愈发严重，因此做出了暂时将群主转移给莎莎的决定，谢谢理解\n\n「莎の幼稚园 - QQ（1055200096）」 https://t.co/vpIhRYV3vM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Changsha, Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.97087,
+                  28.19874
+                ],
+                "type": "Point"
+              },
+              "locality": "Changsha",
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2121302574737617132",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1778090792390959104/-k1xKj1N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1158,
+          "following_count": 972,
+          "like_count": 8791,
+          "listed_count": 2,
+          "media_count": 347,
+          "tweet_count": 2467
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-09T16:05:40.000Z",
+        "description": "✨星海幽暗，孤寂无垠，直到有人点燃了自我，宇宙才拥有最初的光✨\nMtF🏳️‍⚧️🍥｜嵌入式｜DIY｜数码科技｜二次元\n建议阅读置顶文章查看我的使用方法❤️\n☺️朝思暮想 魂牵梦萦 @conv1x1\n😰@kasuganomiku 里里里里里！\n😗商务 v：sakurasnow-miku（注明来意）",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 98,
+                "start": 90,
+                "username": "conv1x1"
+              },
+              {
+                "end": 113,
+                "start": 100,
+                "username": "kasuganomiku"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "sakurasnow.cn",
+                "end": 23,
+                "expanded_url": "https://sakurasnow.cn",
+                "start": 0,
+                "url": "https://t.co/MuOuTD8bKG"
+              }
+            ]
+          }
+        },
+        "id": "1545801302617116672",
+        "is_identity_verified": true,
+        "location": "Inner Mongolia,P.R.China",
+        "most_recent_tweet_id": "2121273913154085168",
+        "name": "夜桜侵雪～🫪",
+        "pinned_tweet_id": "2109348178613174444",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1545801302617116672/1791741841",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1995204955968557056/XnPwmQB3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2478,
+          "following_count": 2068,
+          "like_count": 7482,
+          "listed_count": 4,
+          "media_count": 1290,
+          "tweet_count": 9739
+        },
+        "url": "https://t.co/MuOuTD8bKG",
+        "username": "Minecraftxfj",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-12T13:41:48.000Z",
+        "description": "Heya! I'm IrisDream! | 🏳️‍⚧️MtX | 🍥08/31, 2026\nALSO(亦可称) :\"Turqessa\"/ ｢莎莎｣/ ｢桃瀬 都琉｣\n🐧MANJARO | INFJ | 社会自由派\nLangs: EO🌏? | EN🇬🇧 | 汉语🇨🇳/漢語🇹🇼",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "iris-dream.top",
+                "end": 23,
+                "expanded_url": "https://iris-dream.top",
+                "start": 0,
+                "url": "https://t.co/q5X7A0QDla"
+              }
+            ]
+          }
+        },
+        "id": "2098768675818119168",
+        "is_identity_verified": false,
+        "location": "Dreamland with iris",
+        "most_recent_tweet_id": "2121282584714133653",
+        "name": "IrisDream³",
+        "pinned_tweet_id": "2111149088955588820",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2098768675818119168/1793897490",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105613341318397952/NIRU2WvW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 73,
+          "following_count": 67,
+          "like_count": 442,
+          "listed_count": 0,
+          "media_count": 20,
+          "tweet_count": 252
+        },
+        "url": "https://t.co/q5X7A0QDla",
+        "username": "IrisDream_Cubic",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

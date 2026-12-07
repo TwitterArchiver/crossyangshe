@@ -1,0 +1,278 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1561806114274287616",
+    "conversation_id": "2127698460854079497",
+    "created_at": "2026-12-01T12:00:11.000Z",
+    "display_text_range": [
+      12,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T13:00:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127734502751653997"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2072797085251059713",
+          "start": 0,
+          "username": "EverBlue_H"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127734502751653997",
+    "in_reply_to_user_id": "2072797085251059713",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127698460854079497",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@EverBlue_H 这种真的很过分很过分，如果是AZ的话就直接上门找他了，拖欠工资不让人活了……"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 531,
+        "media_key": "3_2127698452167675905",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYcaeB6aUAEny8n.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1561806114274287616",
+        "conversation_id": "2127698460854079497",
+        "created_at": "2026-12-01T12:00:11.000Z",
+        "display_text_range": [
+          12,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T13:00:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127734502751653997"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2072797085251059713",
+              "start": 0,
+              "username": "EverBlue_H"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127734502751653997",
+        "in_reply_to_user_id": "2072797085251059713",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127698460854079497",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@EverBlue_H 这种真的很过分很过分，如果是AZ的话就直接上门找他了，拖欠工资不让人活了……"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127698452167675905"
+          ]
+        },
+        "author_id": "2072797085251059713",
+        "conversation_id": "2127698460854079497",
+        "created_at": "2026-12-01T09:36:58.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T10:36:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127698460854079497"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/obiy7OKBkG",
+              "end": 39,
+              "expanded_url": "https://x.com/EverBlue_H/status/2127698460854079497/photo/1",
+              "media_key": "3_2127698452167675905",
+              "start": 16,
+              "url": "https://t.co/obiy7OKBkG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127698460854079497",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127698452167675905"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 556,
+          "like_count": 17,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "为什么裁了我还要拖欠工资。。。 https://t.co/obiy7OKBkG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Changsha, Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.97087,
+                  28.19874
+                ],
+                "type": "Point"
+              },
+              "locality": "Changsha",
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2127734502751653997",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123406419802431489/cDKhcezR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1256,
+          "following_count": 1088,
+          "like_count": 10053,
+          "listed_count": 2,
+          "media_count": 401,
+          "tweet_count": 2977
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-02T21:39:36.000Z",
+        "description": "无证含糖MTF丨HRT日期2026.10.26丨生产日期2010.10.08丨双相 精分丨INFP-OH丨休学失业丨坐标湖南丨已炸柜\n恋人:@sgxq0203\n最爱的姐姐:@sakana829\n匿名提问:https://t.co/ErkvpRw6mc",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 70,
+                "username": "sgxq0203"
+              },
+              {
+                "end": 96,
+                "start": 86,
+                "username": "sakana829"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/everblue",
+                "end": 125,
+                "expanded_url": "https://ngl.link/everblue",
+                "start": 102,
+                "url": "https://t.co/ErkvpRw6mc"
+              }
+            ]
+          }
+        },
+        "id": "2072797085251059713",
+        "is_identity_verified": false,
+        "location": "In your heart",
+        "most_recent_tweet_id": "2127719214291239164",
+        "name": "EverBlue🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2127702413964673207",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2072797085251059713/1795517245",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107559929456553984/HCwDMbs7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 711,
+          "following_count": 590,
+          "like_count": 639,
+          "listed_count": 3,
+          "media_count": 92,
+          "tweet_count": 336
+        },
+        "url": "",
+        "username": "EverBlue_H",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

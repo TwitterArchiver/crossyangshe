@@ -1,0 +1,423 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121981853154611200",
+        "3_2121981853074923520",
+        "3_2121981853058150400"
+      ],
+      "media_source_tweet_id": [
+        "2121981860117106903",
+        "2121981860117106903",
+        "2121981860117106903"
+      ]
+    },
+    "author_id": "1561806114274287616",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2122343489505788327",
+    "created_at": "2026-11-16T14:58:13.000Z",
+    "display_text_range": [
+      0,
+      95
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T15:58:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122343489505788327"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1974420946045071360",
+          "start": 3,
+          "username": "sunny98398"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/cEqng8wAAH",
+          "end": 95,
+          "expanded_url": "https://x.com/sunny98398/status/2121981860117106903/photo/1",
+          "media_key": "3_2121981853154611200",
+          "start": 72,
+          "url": "https://t.co/cEqng8wAAH"
+        },
+        {
+          "display_url": "pic.x.com/cEqng8wAAH",
+          "end": 95,
+          "expanded_url": "https://x.com/sunny98398/status/2121981860117106903/photo/2",
+          "media_key": "3_2121981853074923520",
+          "start": 72,
+          "url": "https://t.co/cEqng8wAAH"
+        },
+        {
+          "display_url": "pic.x.com/cEqng8wAAH",
+          "end": 95,
+          "expanded_url": "https://x.com/sunny98398/status/2121981860117106903/photo/3",
+          "media_key": "3_2121981853058150400",
+          "start": 72,
+          "url": "https://t.co/cEqng8wAAH"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122343489505788327",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121981853154611200"
+      },
+      {
+        "media_key": "3_2121981853074923520"
+      },
+      {
+        "media_key": "3_2121981853058150400"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 6
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121981860117106903",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @sunny98398: 這裡是濪\n歡迎大家能與我成為推友 是網絡讓我們能彼此連結\n來到這可否能為你帶來安寧\n賜予的陪伴也是另類的避風港 https://t.co/cEqng8wAAH"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1004,
+        "media_key": "3_2121981853154611200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXLLQLEbEAAukDO.jpg",
+        "width": 1784
+      },
+      {
+        "height": 1536,
+        "media_key": "3_2121981853074923520",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXLLQKxbIAAc9uu.jpg",
+        "width": 2048
+      },
+      {
+        "height": 881,
+        "media_key": "3_2121981853058150400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXLLQKtbMAAS2wC.jpg",
+        "width": 1576
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121981853154611200",
+            "3_2121981853074923520",
+            "3_2121981853058150400"
+          ],
+          "media_source_tweet_id": [
+            "2121981860117106903",
+            "2121981860117106903",
+            "2121981860117106903"
+          ]
+        },
+        "author_id": "1561806114274287616",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2122343489505788327",
+        "created_at": "2026-11-16T14:58:13.000Z",
+        "display_text_range": [
+          0,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T15:58:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122343489505788327"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1974420946045071360",
+              "start": 3,
+              "username": "sunny98398"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/cEqng8wAAH",
+              "end": 95,
+              "expanded_url": "https://x.com/sunny98398/status/2121981860117106903/photo/1",
+              "media_key": "3_2121981853154611200",
+              "start": 72,
+              "url": "https://t.co/cEqng8wAAH"
+            },
+            {
+              "display_url": "pic.x.com/cEqng8wAAH",
+              "end": 95,
+              "expanded_url": "https://x.com/sunny98398/status/2121981860117106903/photo/2",
+              "media_key": "3_2121981853074923520",
+              "start": 72,
+              "url": "https://t.co/cEqng8wAAH"
+            },
+            {
+              "display_url": "pic.x.com/cEqng8wAAH",
+              "end": 95,
+              "expanded_url": "https://x.com/sunny98398/status/2121981860117106903/photo/3",
+              "media_key": "3_2121981853058150400",
+              "start": 72,
+              "url": "https://t.co/cEqng8wAAH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122343489505788327",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121981853154611200"
+          },
+          {
+            "media_key": "3_2121981853074923520"
+          },
+          {
+            "media_key": "3_2121981853058150400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121981860117106903",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @sunny98398: 這裡是濪\n歡迎大家能與我成為推友 是網絡讓我們能彼此連結\n來到這可否能為你帶來安寧\n賜予的陪伴也是另類的避風港 https://t.co/cEqng8wAAH"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121981853154611200",
+            "3_2121981853074923520",
+            "3_2121981853058150400"
+          ]
+        },
+        "author_id": "1974420946045071360",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2121981860117106903",
+        "created_at": "2026-11-15T15:01:14.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T16:01:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121981860117106903"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cEqng8wAAH",
+              "end": 79,
+              "expanded_url": "https://x.com/sunny98398/status/2121981860117106903/photo/1",
+              "media_key": "3_2121981853154611200",
+              "start": 56,
+              "url": "https://t.co/cEqng8wAAH"
+            },
+            {
+              "display_url": "pic.x.com/cEqng8wAAH",
+              "end": 79,
+              "expanded_url": "https://x.com/sunny98398/status/2121981860117106903/photo/2",
+              "media_key": "3_2121981853074923520",
+              "start": 56,
+              "url": "https://t.co/cEqng8wAAH"
+            },
+            {
+              "display_url": "pic.x.com/cEqng8wAAH",
+              "end": 79,
+              "expanded_url": "https://x.com/sunny98398/status/2121981860117106903/photo/3",
+              "media_key": "3_2121981853058150400",
+              "start": 56,
+              "url": "https://t.co/cEqng8wAAH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121981860117106903",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121981853154611200"
+          },
+          {
+            "media_key": "3_2121981853074923520"
+          },
+          {
+            "media_key": "3_2121981853058150400"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 286,
+          "like_count": 14,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "這裡是濪\n歡迎大家能與我成為推友 是網絡讓我們能彼此連結\n來到這可否能為你帶來安寧\n賜予的陪伴也是另類的避風港 https://t.co/cEqng8wAAH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2122343489505788327",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1778090792390959104/-k1xKj1N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1180,
+          "following_count": 991,
+          "like_count": 9054,
+          "listed_count": 3,
+          "media_count": 362,
+          "tweet_count": 2583
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-04T10:27:10.000Z",
+        "description": "泡麵教教主｜友LGBTQ+🏳️‍⚧️｜已有對象勿越界｜無性別｜可互fo｜已確診：焦慮症.憂鬱症｜負面發佈於小號 ｜@cicilngy197653｜不歧視人種/國籍/宗教/性向/性別 因人人平等｜不批判傷疤 因那是以前面對深淵的救贖｜不嘲笑苦難 因每人的感受都有所不同｜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 72,
+                "start": 57,
+                "username": "cicilngy197653"
+              }
+            ]
+          }
+        },
+        "id": "1974420946045071360",
+        "is_identity_verified": false,
+        "location": "泡麵教",
+        "most_recent_tweet_id": "2122342050796626421",
+        "name": "濪",
+        "pinned_tweet_id": "2121981860117106903",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1974420946045071360/1794825484",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119419179778674688/ui3DMF5z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 151,
+          "following_count": 154,
+          "like_count": 5368,
+          "listed_count": 0,
+          "media_count": 201,
+          "tweet_count": 2241
+        },
+        "url": "",
+        "username": "sunny98398",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

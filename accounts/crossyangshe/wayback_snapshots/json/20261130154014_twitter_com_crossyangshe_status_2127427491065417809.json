@@ -1,0 +1,269 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1561806114274287616",
+    "conversation_id": "2126323497907675453",
+    "created_at": "2026-11-30T15:40:14.000Z",
+    "display_text_range": [
+      8,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-30T16:40:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127427491065417809"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2045224199120191488",
+          "start": 0,
+          "username": "qwqcon"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127427491065417809",
+    "in_reply_to_user_id": "2045224199120191488",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126323497907675453",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@qwqcon 请问一下可以出一点给AZ吗，求求了，这对AZ很重要😿😿😿"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2126323485211533313",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYI38a2aoAEKgRl.jpg",
+        "width": 380
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1561806114274287616",
+        "conversation_id": "2126323497907675453",
+        "created_at": "2026-11-30T15:40:14.000Z",
+        "display_text_range": [
+          8,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T16:40:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127427491065417809"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2045224199120191488",
+              "start": 0,
+              "username": "qwqcon"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127427491065417809",
+        "in_reply_to_user_id": "2045224199120191488",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126323497907675453",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qwqcon 请问一下可以出一点给AZ吗，求求了，这对AZ很重要😿😿😿"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126323485211533313"
+          ]
+        },
+        "author_id": "2045224199120191488",
+        "conversation_id": "2126323497907675453",
+        "created_at": "2026-11-27T14:33:21.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T15:33:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126323497907675453"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nB4bsFetnM",
+              "end": 54,
+              "expanded_url": "https://x.com/qwqcon/status/2126323497907675453/photo/1",
+              "media_key": "3_2126323485211533313",
+              "start": 31,
+              "url": "https://t.co/nB4bsFetnM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126323497907675453",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126323485211533313"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 2233,
+          "like_count": 29,
+          "quote_count": 2,
+          "reply_count": 6,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "悲\n想仅用于合法合规的科研与教学实验的亚硝酸钠再也无法网购了 https://t.co/nB4bsFetnM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Changsha, Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.97087,
+                  28.19874
+                ],
+                "type": "Point"
+              },
+              "locality": "Changsha",
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2127427491065417809",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123406419802431489/cDKhcezR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1246,
+          "following_count": 1072,
+          "like_count": 9968,
+          "listed_count": 2,
+          "media_count": 396,
+          "tweet_count": 2943
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-17T19:34:04.000Z",
+        "description": "09 | 🍥 HRT 2026.2.21 | 📍广东\nSensitive & low-energy🚪DM $8 (Trans free)\nTech / Finance / AI / CS enthusiast ✨\n@luoaowoo (bestie) | @Progynocat (cat)",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 116,
+                "start": 107,
+                "username": "luoaowoo"
+              },
+              {
+                "end": 139,
+                "start": 128,
+                "username": "Progynocat"
+              }
+            ]
+          }
+        },
+        "id": "2045224199120191488",
+        "is_identity_verified": false,
+        "location": "Your WiFi ",
+        "most_recent_tweet_id": "2127426301560869167",
+        "name": "浅葱🏳️‍⚧️",
+        "pinned_tweet_id": "2126513987097346410",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2045224199120191488/1794970924",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122876526630936576/hDyNN_if_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1455,
+          "following_count": 1224,
+          "like_count": 2551,
+          "listed_count": 1,
+          "media_count": 118,
+          "tweet_count": 1719
+        },
+        "url": "",
+        "username": "qwqcon",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

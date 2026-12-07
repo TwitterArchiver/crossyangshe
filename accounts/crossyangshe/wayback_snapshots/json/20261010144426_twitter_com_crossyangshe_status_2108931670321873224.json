@@ -1,0 +1,224 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108931645906767872",
+        "3_2108931655163596800",
+        "3_2108931663166345216"
+      ]
+    },
+    "author_id": "1561806114274287616",
+    "conversation_id": "2108931670321873224",
+    "created_at": "2026-10-10T14:44:26.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T15:44:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2108931670321873224"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/R79rxeSHng",
+          "end": 81,
+          "expanded_url": "https://x.com/crossyangshe/status/2108931670321873224/photo/1",
+          "media_key": "3_2108931645906767872",
+          "start": 58,
+          "url": "https://t.co/R79rxeSHng"
+        },
+        {
+          "display_url": "pic.x.com/R79rxeSHng",
+          "end": 81,
+          "expanded_url": "https://x.com/crossyangshe/status/2108931670321873224/photo/1",
+          "media_key": "3_2108931655163596800",
+          "start": 58,
+          "url": "https://t.co/R79rxeSHng"
+        },
+        {
+          "display_url": "pic.x.com/R79rxeSHng",
+          "end": 81,
+          "expanded_url": "https://x.com/crossyangshe/status/2108931670321873224/photo/1",
+          "media_key": "3_2108931663166345216",
+          "start": 58,
+          "url": "https://t.co/R79rxeSHng"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108931670321873224",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2108931645906767872"
+      },
+      {
+        "media_key": "3_2108931655163596800"
+      },
+      {
+        "media_key": "3_2108931663166345216"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "真的很感谢你们，今天梯子炸掉了，有了你们的帮助AZ可以又活一段时间了，真的很感谢你们不知道该怎么报答你们才好😭😭😭 https://t.co/R79rxeSHng"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1470,
+        "media_key": "3_2108931645906767872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HURuKInaUAA_4u5.jpg",
+        "width": 1260
+      },
+      {
+        "height": 2800,
+        "media_key": "3_2108931655163596800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HURuKrGaUAAns0p.jpg",
+        "width": 1260
+      },
+      {
+        "height": 1426,
+        "media_key": "3_2108931663166345216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HURuLI6akAA2JU0.jpg",
+        "width": 1260
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108931645906767872",
+            "3_2108931655163596800",
+            "3_2108931663166345216"
+          ]
+        },
+        "author_id": "1561806114274287616",
+        "conversation_id": "2108931670321873224",
+        "created_at": "2026-10-10T14:44:26.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T15:44:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108931670321873224"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/R79rxeSHng",
+              "end": 81,
+              "expanded_url": "https://x.com/crossyangshe/status/2108931670321873224/photo/1",
+              "media_key": "3_2108931645906767872",
+              "start": 58,
+              "url": "https://t.co/R79rxeSHng"
+            },
+            {
+              "display_url": "pic.x.com/R79rxeSHng",
+              "end": 81,
+              "expanded_url": "https://x.com/crossyangshe/status/2108931670321873224/photo/1",
+              "media_key": "3_2108931655163596800",
+              "start": 58,
+              "url": "https://t.co/R79rxeSHng"
+            },
+            {
+              "display_url": "pic.x.com/R79rxeSHng",
+              "end": 81,
+              "expanded_url": "https://x.com/crossyangshe/status/2108931670321873224/photo/1",
+              "media_key": "3_2108931663166345216",
+              "start": 58,
+              "url": "https://t.co/R79rxeSHng"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108931670321873224",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108931645906767872"
+          },
+          {
+            "media_key": "3_2108931655163596800"
+          },
+          {
+            "media_key": "3_2108931663166345216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "真的很感谢你们，今天梯子炸掉了，有了你们的帮助AZ可以又活一段时间了，真的很感谢你们不知道该怎么报答你们才好😭😭😭 https://t.co/R79rxeSHng"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2108931670321873224",
+        "name": "AZ.",
+        "pinned_tweet_id": "2085780050759328158",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1778090792390959104/-k1xKj1N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 843,
+          "following_count": 740,
+          "like_count": 7768,
+          "listed_count": 2,
+          "media_count": 253,
+          "tweet_count": 1929
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,443 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118020458583142401",
+        "3_2118020468758532096",
+        "3_2118020483375648768",
+        "3_2118020495253876736"
+      ],
+      "media_source_tweet_id": [
+        "2118020501541175317",
+        "2118020501541175317",
+        "2118020501541175317",
+        "2118020501541175317"
+      ]
+    },
+    "author_id": "1561806114274287616",
+    "conversation_id": "2118546843953152043",
+    "created_at": "2026-11-06T03:31:42.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T04:31:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118546843953152043"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1965180090402410496",
+          "start": 3,
+          "username": "EllisMelin8707"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/qjlxccw5KD",
+          "end": 65,
+          "expanded_url": "https://x.com/EllisMelin8707/status/2118020501541175317/photo/1",
+          "media_key": "3_2118020458583142401",
+          "start": 42,
+          "url": "https://t.co/qjlxccw5KD"
+        },
+        {
+          "display_url": "pic.x.com/qjlxccw5KD",
+          "end": 65,
+          "expanded_url": "https://x.com/EllisMelin8707/status/2118020501541175317/photo/1",
+          "media_key": "3_2118020468758532096",
+          "start": 42,
+          "url": "https://t.co/qjlxccw5KD"
+        },
+        {
+          "display_url": "pic.x.com/qjlxccw5KD",
+          "end": 65,
+          "expanded_url": "https://x.com/EllisMelin8707/status/2118020501541175317/photo/1",
+          "media_key": "3_2118020483375648768",
+          "start": 42,
+          "url": "https://t.co/qjlxccw5KD"
+        },
+        {
+          "display_url": "pic.x.com/qjlxccw5KD",
+          "end": 65,
+          "expanded_url": "https://x.com/EllisMelin8707/status/2118020501541175317/photo/1",
+          "media_key": "3_2118020495253876736",
+          "start": 42,
+          "url": "https://t.co/qjlxccw5KD"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118546843953152043",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2118020458583142401"
+      },
+      {
+        "media_key": "3_2118020468758532096"
+      },
+      {
+        "media_key": "3_2118020483375648768"
+      },
+      {
+        "media_key": "3_2118020495253876736"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 11
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118020501541175317",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @EllisMelin8707: 这里是小泪，求过门谢谢喵\n欢迎互转互fo呀 https://t.co/qjlxccw5KD"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1125,
+        "media_key": "3_2118020458583142401",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWS4YqTbsAED_6r.jpg",
+        "width": 1078
+      },
+      {
+        "height": 4096,
+        "media_key": "3_2118020468758532096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWS4ZQNb0AA6-Bz.jpg",
+        "width": 3072
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2118020483375648768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWS4aGqbUAAMN72.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1037,
+        "media_key": "3_2118020495253876736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWS4ay6asAATeUY.jpg",
+        "width": 1037
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118020458583142401",
+            "3_2118020468758532096",
+            "3_2118020483375648768",
+            "3_2118020495253876736"
+          ],
+          "media_source_tweet_id": [
+            "2118020501541175317",
+            "2118020501541175317",
+            "2118020501541175317",
+            "2118020501541175317"
+          ]
+        },
+        "author_id": "1561806114274287616",
+        "conversation_id": "2118546843953152043",
+        "created_at": "2026-11-06T03:31:42.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T04:31:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118546843953152043"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1965180090402410496",
+              "start": 3,
+              "username": "EllisMelin8707"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/qjlxccw5KD",
+              "end": 65,
+              "expanded_url": "https://x.com/EllisMelin8707/status/2118020501541175317/photo/1",
+              "media_key": "3_2118020458583142401",
+              "start": 42,
+              "url": "https://t.co/qjlxccw5KD"
+            },
+            {
+              "display_url": "pic.x.com/qjlxccw5KD",
+              "end": 65,
+              "expanded_url": "https://x.com/EllisMelin8707/status/2118020501541175317/photo/1",
+              "media_key": "3_2118020468758532096",
+              "start": 42,
+              "url": "https://t.co/qjlxccw5KD"
+            },
+            {
+              "display_url": "pic.x.com/qjlxccw5KD",
+              "end": 65,
+              "expanded_url": "https://x.com/EllisMelin8707/status/2118020501541175317/photo/1",
+              "media_key": "3_2118020483375648768",
+              "start": 42,
+              "url": "https://t.co/qjlxccw5KD"
+            },
+            {
+              "display_url": "pic.x.com/qjlxccw5KD",
+              "end": 65,
+              "expanded_url": "https://x.com/EllisMelin8707/status/2118020501541175317/photo/1",
+              "media_key": "3_2118020495253876736",
+              "start": 42,
+              "url": "https://t.co/qjlxccw5KD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118546843953152043",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118020458583142401"
+          },
+          {
+            "media_key": "3_2118020468758532096"
+          },
+          {
+            "media_key": "3_2118020483375648768"
+          },
+          {
+            "media_key": "3_2118020495253876736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 11
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118020501541175317",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @EllisMelin8707: 这里是小泪，求过门谢谢喵\n欢迎互转互fo呀 https://t.co/qjlxccw5KD"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118020458583142401",
+            "3_2118020468758532096",
+            "3_2118020483375648768",
+            "3_2118020495253876736"
+          ]
+        },
+        "author_id": "1965180090402410496",
+        "conversation_id": "2118020501541175317",
+        "created_at": "2026-11-04T16:40:13.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T17:40:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118020501541175317"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qjlxccw5KD",
+              "end": 45,
+              "expanded_url": "https://x.com/EllisMelin8707/status/2118020501541175317/photo/1",
+              "media_key": "3_2118020458583142401",
+              "start": 22,
+              "url": "https://t.co/qjlxccw5KD"
+            },
+            {
+              "display_url": "pic.x.com/qjlxccw5KD",
+              "end": 45,
+              "expanded_url": "https://x.com/EllisMelin8707/status/2118020501541175317/photo/1",
+              "media_key": "3_2118020468758532096",
+              "start": 22,
+              "url": "https://t.co/qjlxccw5KD"
+            },
+            {
+              "display_url": "pic.x.com/qjlxccw5KD",
+              "end": 45,
+              "expanded_url": "https://x.com/EllisMelin8707/status/2118020501541175317/photo/1",
+              "media_key": "3_2118020483375648768",
+              "start": 22,
+              "url": "https://t.co/qjlxccw5KD"
+            },
+            {
+              "display_url": "pic.x.com/qjlxccw5KD",
+              "end": 45,
+              "expanded_url": "https://x.com/EllisMelin8707/status/2118020501541175317/photo/1",
+              "media_key": "3_2118020495253876736",
+              "start": 22,
+              "url": "https://t.co/qjlxccw5KD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118020501541175317",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118020458583142401"
+          },
+          {
+            "media_key": "3_2118020468758532096"
+          },
+          {
+            "media_key": "3_2118020483375648768"
+          },
+          {
+            "media_key": "3_2118020495253876736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 598,
+          "like_count": 16,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 11
+        },
+        "reply_settings": "everyone",
+        "text": "这里是小泪，求过门谢谢喵\n欢迎互转互fo呀 https://t.co/qjlxccw5KD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Changsha, Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.97087,
+                  28.19874
+                ],
+                "type": "Point"
+              },
+              "locality": "Changsha",
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2118546843953152043",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1778090792390959104/-k1xKj1N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1132,
+          "following_count": 945,
+          "like_count": 8570,
+          "listed_count": 2,
+          "media_count": 331,
+          "tweet_count": 2354
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-09-08T22:27:17.000Z",
+        "description": "大号@PattiMcdan48726🚪52/88/188/288/520，问坐标10r视频验证20r，过🚪不退，详细看简介p1，洲瓦陪玩请来找我！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 2,
+                "username": "PattiMcdan48726"
+              }
+            ]
+          }
+        },
+        "id": "1965180090402410496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118480064232988922",
+        "name": "若能與淚問心真",
+        "pinned_tweet_id": "2118020501541175317",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1965180090402410496/1793543640",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118021332655026180/ZbZdLf2M_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 65,
+          "following_count": 9,
+          "like_count": 3,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 25
+        },
+        "url": "",
+        "username": "EllisMelin8707",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

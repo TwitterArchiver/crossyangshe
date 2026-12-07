@@ -1,0 +1,252 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1561806114274287616",
+    "conversation_id": "2117745339918860386",
+    "created_at": "2026-11-03T22:26:49.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T23:26:49.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117745339918860386"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1270579425592180739",
+          "start": 3,
+          "username": "Realxiaoxing"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117745339918860386",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 13
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117240806247739768",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Realxiaoxing: 哔哔姬突发奇想，想发许愿福利🧧\n福利规则:1.关注哔哔姬\n                  2.转发点赞本条推文\n                  3.在本评论区向哔哔许个小愿望，哔哔尽力帮你完成😋\n                  4…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1561806114274287616",
+        "conversation_id": "2117745339918860386",
+        "created_at": "2026-11-03T22:26:49.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T23:26:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117745339918860386"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1270579425592180739",
+              "start": 3,
+              "username": "Realxiaoxing"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117745339918860386",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 13
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117240806247739768",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Realxiaoxing: 哔哔姬突发奇想，想发许愿福利🧧\n福利规则:1.关注哔哔姬\n                  2.转发点赞本条推文\n                  3.在本评论区向哔哔许个小愿望，哔哔尽力帮你完成😋\n                  4…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1270579425592180739",
+        "conversation_id": "2117240806247739768",
+        "created_at": "2026-11-02T13:01:59.000Z",
+        "display_text_range": [
+          0,
+          158
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T14:01:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117240806247739768"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117240806247739768",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1096,
+          "like_count": 39,
+          "quote_count": 2,
+          "reply_count": 17,
+          "retweet_count": 13
+        },
+        "reply_settings": "everyone",
+        "text": "哔哔姬突发奇想，想发许愿福利🧧\n福利规则:1.关注哔哔姬\n                  2.转发点赞本条推文\n                  3.在本评论区向哔哔许个小愿望，哔哔尽力帮你完成😋\n                  4.活动规则解释权由哔哔说了算\n                 5.哔哔哔"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Changsha, Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.97087,
+                  28.19874
+                ],
+                "type": "Point"
+              },
+              "locality": "Changsha",
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2117745339918860386",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1778090792390959104/-k1xKj1N_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1117,
+          "following_count": 930,
+          "like_count": 8520,
+          "listed_count": 2,
+          "media_count": 328,
+          "tweet_count": 2316
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-06-10T05:00:25.000Z",
+        "description": "人设:网络bot，性别无（友人类）\n会点法术，是个会魔法的中国律师\nSwitch，双子座，单身\n互fo请私信，哔哔哔\n摸鱼，性取向女♀\n最爱随机刷帖交朋友，哔哔哔\nngl匿名链接:https://t.co/2sAm5nOpRh\n电报链接：https://t.co/Kr5xo01Zdj",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/realxiaoxing",
+                "end": 113,
+                "expanded_url": "https://ngl.link/realxiaoxing",
+                "start": 90,
+                "url": "https://t.co/2sAm5nOpRh"
+              },
+              {
+                "display_url": "t.me/bbjixiaoxing",
+                "end": 142,
+                "expanded_url": "http://t.me/bbjixiaoxing",
+                "start": 119,
+                "url": "https://t.co/Kr5xo01Zdj"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "blog.bibiji.cyou",
+                "end": 23,
+                "expanded_url": "https://blog.bibiji.cyou/",
+                "start": 0,
+                "url": "https://t.co/R7SjnIzVCG"
+              }
+            ]
+          }
+        },
+        "id": "1270579425592180739",
+        "is_identity_verified": false,
+        "location": "Intelnet",
+        "most_recent_tweet_id": "2117745047970120049",
+        "name": "哔哔姬",
+        "pinned_tweet_id": "2117240806247739768",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1270579425592180739/1633400142",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106242036194267136/IAxBaENi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5012,
+          "following_count": 851,
+          "like_count": 57345,
+          "listed_count": 19,
+          "media_count": 1463,
+          "tweet_count": 14561
+        },
+        "url": "https://t.co/R7SjnIzVCG",
+        "username": "Realxiaoxing",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

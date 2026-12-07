@@ -1,0 +1,253 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1561806114274287616",
+    "conversation_id": "2124936015987282169",
+    "created_at": "2026-11-24T01:43:25.000Z",
+    "display_text_range": [
+      7,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T02:43:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125042571475095870"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 6,
+          "id": "2097464710199377920",
+          "start": 0,
+          "username": "dx0zo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125042571475095870",
+    "in_reply_to_user_id": "2097464710199377920",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 1,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124936015987282169",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@dx0zo 老实赚钱很枯燥吧"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1920,
+        "media_key": "3_2124929676867186688",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX1ESGJasAAHLs0.jpg",
+        "width": 1015
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1561806114274287616",
+        "conversation_id": "2124936015987282169",
+        "created_at": "2026-11-24T01:43:25.000Z",
+        "display_text_range": [
+          7,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T02:43:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125042571475095870"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 6,
+              "id": "2097464710199377920",
+              "start": 0,
+              "username": "dx0zo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125042571475095870",
+        "in_reply_to_user_id": "2097464710199377920",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124936015987282169",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dx0zo 老实赚钱很枯燥吧"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124929676867186688"
+          ]
+        },
+        "author_id": "2097464710199377920",
+        "conversation_id": "2124936015987282169",
+        "created_at": "2026-11-23T18:40:00.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T19:40:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124936015987282169"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/e5QhieFdHU",
+              "end": 45,
+              "expanded_url": "https://x.com/dx0zo/status/2124936015987282169/photo/1",
+              "media_key": "3_2124929676867186688",
+              "start": 22,
+              "url": "https://t.co/e5QhieFdHU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124936015987282169",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124929676867186688"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 476,
+          "like_count": 24,
+          "quote_count": 0,
+          "reply_count": 22,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "好想回到一天前😭😭\n\n给我个机会行不行😭😭 https://t.co/e5QhieFdHU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-08-22T20:03:01.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "CN",
+              "full_name": "Changsha, Hunan, China",
+              "geo": {
+                "coordinates": [
+                  112.97087,
+                  28.19874
+                ],
+                "type": "Point"
+              },
+              "locality": "Changsha",
+              "region": "Hunan"
+            }
+          ]
+        },
+        "description": "你們好呀，我是az！成分：重抑中焦/od/自傷/自殺念頭/infp-t/音遊/二游（不怎麼玩了）/端遊/最喜欢的作家是太宰治\n目前打算回归现实生活了，我真的希望陷入深渊的所有人都可以摆脱苦难，哪怕很难，但是我想试一下，要战胜逆流河，我多么无比渴望现实的美好，哪怕很难，1125306051（AZ的q群）",
+        "id": "1561806114274287616",
+        "is_identity_verified": false,
+        "location": "長沙",
+        "most_recent_tweet_id": "2125042571475095870",
+        "name": "AZ.",
+        "pinned_tweet_id": "2116109723107995989",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1561806114274287616/1786474392",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123406419802431489/cDKhcezR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1228,
+          "following_count": 1040,
+          "like_count": 9466,
+          "listed_count": 2,
+          "media_count": 380,
+          "tweet_count": 2757
+        },
+        "url": "",
+        "username": "crossyangshe",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-08T23:20:28.000Z",
+        "description": "|奶蛙爱好者|奶蛙作图者|01年|9年中度抑郁焦虑|辞职躺平中|懒狗INFP|",
+        "id": "2097464710199377920",
+        "is_identity_verified": false,
+        "location": "家里蹲有限公司",
+        "most_recent_tweet_id": "2125040210123845785",
+        "name": "西酞普兰",
+        "pinned_tweet_id": "2124839297694212391",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2097464710199377920/1794686545",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121695259486998528/8eY464n1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5768,
+          "following_count": 5666,
+          "like_count": 42916,
+          "listed_count": 8,
+          "media_count": 564,
+          "tweet_count": 38592
+        },
+        "url": "",
+        "username": "dx0zo",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
